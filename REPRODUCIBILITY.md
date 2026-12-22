@@ -1,6 +1,6 @@
 # Reproducing the release
 
-Use a fresh checkout of tag v1.1.0 on Linux x86-64. The [dependency pins](requirements.txt) record the analysis environment, including plotting and supporting packages. Use CPython 3.14.4 without optimization. Run from the repository root.
+Use a fresh checkout of tag v1.1.1 on Linux x86-64. The [dependency pins](requirements.txt) record the analysis environment, including plotting and supporting packages. Use CPython 3.14.4 without optimization. Run from the repository root.
 
 ```bash
 sha256sum -c --quiet SHA256SUMS
@@ -60,3 +60,9 @@ Use the first command with `--pdf /path/to/journal.pdf` to repeat the table and 
 - Run `python -B scripts/model_search.py --search` for exploratory optimization. The frozen moment certificates, independently checked under other algorithms, determine feasibility. Tiny optimizer differences are immaterial to those certificates.
 - [Source ledgers](DATA.md) are inputs. Article access is not required for offline arithmetic. To audit extraction, inspect the source independently. Historical metadata checks are documented as queries and response hashes. The protocol checksum records a local sequence without a trusted time service.
 - The negative suite changes single fields across two ledgers, assumptions, rounding, covariance, a result file, graph inputs, graphic bytes and an integrity record. Its rejection criterion differs from the Lean changed-application controls. Tests detect specified corruptions, without establishing complete tamper resistance.
+
+## Abstract and citation checks
+
+The release review compares the six paragraphs under **Abstract** in the [README](README.md) and the [standalone abstract](ABSTRACT.md). The Markdown must match exactly. Rendering the paragraphs as plain text, separating them with a blank line and omitting the final newline must give the decoded `abstract` field of [CITATION.cff](CITATION.cff). Use UTF-8 throughout. The SHA-256 of that text is `71dc96ff1735279468bf8190d4b054476761055f62e6e111d93c1a385fa5c718`.
+
+For the separate metadata check, parse the YAML with duplicate keys rejected and validate it against the [CFF 1.2.0 schema](https://raw.githubusercontent.com/citation-file-format/citation-file-format/1.2.0/schema.json) using JSON Schema Draft 7. Check the version, date and release URL against the published release. These publication checks are separate from the offline scientific replay. The repository manifest covers all three files.

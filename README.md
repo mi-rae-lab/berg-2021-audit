@@ -1,6 +1,6 @@
 # Does speech recognition plateau at eight channels?
 
-**[Berg et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8062138/) · Independent AI audit · [v1.1.0](https://github.com/mi-rae-lab/berg-2021-audit/releases/tag/v1.1.0)**
+**[Berg et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8062138/) · Independent AI audit · [v1.1.1](https://github.com/mi-rae-lab/berg-2021-audit/releases/tag/v1.1.1)**
 
 ## Abstract
 
@@ -16,7 +16,7 @@ Assuming each reported *F* statistic, *p* value and partial η² came from the s
 
 **Conclusions.** Average gains diminished after eight channels. These results neither rule out further benefit nor establish an individual limit on the number of effective channels.
 
-[Scientific assessment](REVIEW.md) · [What changed](RELEASE.md) · [Evidence by claim](IMPACT_ASSESSMENT.md) · [Reproduce the audit](REPRODUCIBILITY.md)
+[Standalone abstract](ABSTRACT.md) · [Scientific assessment](REVIEW.md) · [What changed](RELEASE.md) · [Evidence by claim](IMPACT_ASSESSMENT.md) · [Reproduce the audit](REPRODUCIBILITY.md)
 
 ## Recognition gains from 8 to 12 channels
 

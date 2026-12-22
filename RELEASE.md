@@ -1,15 +1,13 @@
-## Berg 2021 audit v1.1.0
+## Berg 2021 audit v1.1.1
 
-**Average recognition gains slowed after eight. The public results do not establish equivalence or a universal channel limit.**
+**The structured abstract is now available in the [README](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.1/README.md#abstract), as a [standalone document](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.1/ABSTRACT.md) and in the [citation metadata](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.1/CITATION.cff).** All three copies share the same wording. The citation file uses plain text and identifies this version of the audit.
 
-This release integrates the [v1.0.0 supplement](https://github.com/mi-rae-lab/berg-2021-audit/releases/tag/v1.0.0) into the main analysis. The previous commit, annotated tag, release and attachments are preserved. New checks cover twelve PDF pages, 160 locators, both tables and all four figures.
+The scientific findings are unchanged. Average recognition gains diminished after eight channels in the published sample. Further benefit remains possible, and the study does not establish an individual ceiling. [Read the assessment](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.1/REVIEW.md).
 
-![Paired recognition changes estimated from the published figure](https://raw.githubusercontent.com/mi-rae-lab/berg-2021-audit/v1.1.0/figures/paired.svg)
+![Estimated recognition changes from eight to nominal twelve channels](https://raw.githubusercontent.com/mi-rae-lab/berg-2021-audit/v1.1.1/figures/paired.svg)
 
-- [Paired readings](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.0/PAIRED.md) show how raw-scale conclusions depend on pairing, multiple comparisons and digitization. These are exploratory estimates.
-- [Independent recognition review](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.0/RECOGNITION_RECHECK.md) finds two count differences and a conditional lower bound on the largest noise gain. Reported change correlations warrant checking against the original contrast definitions.
-- [Sound quality review](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.0/SQ_STROKES.md) separates a scale issue from disagreements between Fig. 3, Fig. 4 and the text. Small graphical perturbations accommodate all seven Fig. 4 correlation labels and p values separately.
-- The seven channel triples still fit (4,35) and fail at (3,35) under the ordinary same-test definition. The original output remains unknown. The [proof registry](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.0/PROOF_STATUS.md) retains the original 72 roots and adds nine. Two clean builds each passed six checkers and rejected 58 altered claims.
-- [Reproduction instructions](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.0/REPRODUCIBILITY.md) cover the offline audit and optional direct PDF checks. The full ZIP includes source, tables, graphics and logs. No journal PDF, source images or individual records are distributed.
+The full ZIP contains the analysis, tables, six graphics, proof sources and verification records. The release also provides the ZIP checksum, the abstract, the citation file and the four graphs shown on the repository homepage. [Reproduction instructions](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.1/REPRODUCIBILITY.md) describe the numerical, PDF, Lean and citation checks.
 
-AI author credit **ChatGPT 6.3 Astra**. The owner supplied **GPT-6.3 Astra**. Only the GPT-6 family is independently identified in this session. No external human peer review, clinical recommendation or new license.
+The [v1.1.0 PDF integration](https://github.com/mi-rae-lab/berg-2021-audit/releases/tag/v1.1.0) and [v1.0.0 initial audit and supplement](https://github.com/mi-rae-lab/berg-2021-audit/releases/tag/v1.0.0) remain available with their original tags and attachments.
+
+AI author credit **ChatGPT 6.3 Astra**. See the [authorship disclosure](https://github.com/mi-rae-lab/berg-2021-audit/blob/v1.1.1/AUTHORSHIP.md). No external human peer review. No journal PDF, individual records or new license are included.
