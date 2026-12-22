@@ -15,3 +15,16 @@ For the printed vowel bin at m = 3, u ≥ .86. Bound the numerator below by .86^
 [Critical brackets](results/critical.csv) bisect [0,128] 55 times, requiring strict endpoint signs, width 2⁻⁴⁸. All 21 concern fixed degrees and upper tail levels .05, .01, .001. Neither numerical precision nor the formal brackets sharpen the original printed inputs. The transformed survival for one of the seven Lean witnesses uses 14.584, distinct from the printed 14.58 in the numeric center grid. The decimal margins are not confidence intervals.
 
 For univariate SS, inverse intervals and rank see [effect sizes](EFFECT_SIZE_AUDIT.md), [identification](IDENTIFIABILITY.md) and [design](ANCOVA_ANALYSIS.md). For a joint construction using positive definite residual matrices see [counterreview](COUNTERREVIEW.md). For partial variance bounds see [saturation](CHANNEL_SATURATION.md).
+
+## Geometric and count implications added in v1.1.0
+
+With bottom and top ticks z and h, range R and mean cap ordinate m, target t between zero and R needs |t(z−h)−R(z−m)| ≤ 2Re when each coordinate can move by e pixels. Moving the two ticks together by the signed gap divided by 2R and the caps oppositely attains equality in the radius bound. The [formal proof](formal/Berg/Figures.lean) handles positive span and ordered caps. A single pair of tick shifts for the entire panel is a stronger constraint.
+
+For each printed interval [l,r], with common tick displacements u,v, eliminate the independent midpoint displacement between −e and e. Two inequalities remain.
+
+    (R−l)u + lv + Re ≥ l(z−h) − R(z−m)
+    (r−R)u − rv + Re ≥ R(z−m) − r(z−h)
+
+Together with |u|,|v| ≤ e and positive span these characterize accessibility of every display bin on that panel. A cap midpoint can move by any permitted amount by shifting both ends equally. [Exact rational certificates](scripts/shared_axis.py) provide a feasible point and nonnegative weights combining active constraints into a lower bound on e. For CNC quality the [individual tests](results/radii.csv) need at most 3.195 pixels. The joint minimum is 135/28 ≈ 4.82143, reached at u = 711/196, v = −135/28. This comparison uses closed bins including both ties. A strict rounding policy can change endpoint attainment.
+
+For two ten-element sets of measurements, five low starts and six high ends necessarily share at least one index. The [formal argument](formal/Berg/Figures.lean) uses inclusion and exclusion. Neither that argument nor the radius proof infers any data from a picture.

@@ -1,4 +1,6 @@
-R version 4.5.2 (2025-10-31) 
-66 tails, maximum absolute difference 2.220446e-16 
-21 critical values, maximum absolute difference 6.217249e-15 
-24 power targets, maximum absolute difference 8.374412e-13 
+R version 4.5.2 (2025-10-31)
+66 tails, maximum absolute difference 2.220446e-16
+21 critical values, maximum absolute difference 6.217249e-15
+24 power targets, maximum absolute difference 8.374412e-13
+12 paired rows and 12 distance associations, maximum difference from eight-place CSV 4.981618e-09
+7 scatterplot Pearson p values, maximum difference from rounded output 4.480845e-09

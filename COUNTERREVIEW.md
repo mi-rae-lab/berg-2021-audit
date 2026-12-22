@@ -83,3 +83,7 @@ The candidate constants were found by exploratory nonlinear least squares on nor
 - A generalized eta with the same effect and extra nonnegative denominator terms would only decrease the univariate value. The reported pattern requires an increase relative to the literal (3,35) identity. Other metrics or hypotheses would need explicit definitions.
 - Separate univariate and multivariate hypotheses can coexist. Agreement of the multivariate line does not validate labels on the univariate lines.
 - No conclusion about intentionality, data integrity, appropriate clinical settings or the true plateau follows from these constructions. Output rows, contrasts, covariate values, normalization scripts and listener-level covariance are decisive missing evidence.
+
+## Reassessment after PDF retrieval
+
+The [vowel SEM check](DIAGNOSTIC.md) supplies a feasible scalar consequence of the corrected-model hypothesis. The [new trace checks](RECOGNITION_RECHECK.md) also identify constraints the two examples were never designed to satisfy. In particular they do not encode a raw graphical distance-change vector, the apparent noise range or the [zero coding issue](SQ_STROKES.md). A mathematical fit to the selected summaries cannot decide those questions. The numerical certificates remain examples under their original assumptions.

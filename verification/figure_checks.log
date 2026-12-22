@@ -1,0 +1,45 @@
+160 source entries joined to journal pages.
+12 pages, four captions, Table I aggregate checks, 14 Table II tests and 20 pair directions verified.
+28 bar coordinates checked against native PDF rasters.
+Seven vector panels checked, 70 objects including coincident centers.
+templates 46 rows ad9e0dea87a1cf7c39165610ae931679da7aab764c10b4df57c29f69a7e895be
+bars 28 rows 0ccff9536c39fd7c83070d27b181d8e110c9c784adc0740a4eac2a96f5d24144
+contrasts 42 rows 40c329cadd67b1fab112986b4a0bd9a5526151073a0993274e856fb986a5d434
+scatter 7 rows 1062aac45c466989cde8ccc0bd53aeeb5c6928c7fc3bfeca9c817f4a5220e33e
+PDF SHA256 8486356876bf9757a8603696b0fd33a94b64a31db7f5b545cbfbecaca947a197
+axis zero, maximum 1029.5 547.5 caps [878, 807, 791, 765] [955, 891, 857.5, 841.5]
+means [23.44398340248963, 37.44813278008299, 42.58298755186722, 46.93983402489627] SEMs [7.987551867219917, 8.713692946058092, 6.898340248962656, 7.935684647302905]
+RMS read, required, largest cap shift in pixels 7.910303701527648 7.929744721432388 0.10322269116435345
+RMS sensitivity 1 px 7.671715328945798 8.150916865391757
+RMS sensitivity 2 px 7.435129737328703 8.393577500523595
+axis zero, maximum 962.5 553.5 caps [929, 829, 827, 810] [956, 880, 873.5, 858.5]
+means [0.48899755501222497, 2.640586797066015, 2.7444987775061125, 3.1356968215158925] SEMs [0.33007334963325186, 0.6234718826405868, 0.5684596577017116, 0.5929095354523228]
+Noise SQ midpoint uncertainty 1 px 0.0488997555012225 overlap with nearest tenth bins [False, True, False, False]
+Noise SQ midpoint uncertainty 2 px 0.097799511002445 overlap with nearest tenth bins [True, True, False, False]
+Noise SQ midpoint uncertainty 3 px 0.1466992665036675 overlap with nearest tenth bins [True, True, True, False]
+cnc_sq min fitted columns, max fit residual (px), max join gap (SQ), max tick residual (SQ): 64.00000 0.79752 0.00331 0.01186
+quiet_sq min fitted columns, max fit residual (px), max join gap (SQ), max tick residual (SQ): 64.00000 0.55881 0.01101 0.01171
+noise_sq min fitted columns, max fit residual (px), max join gap (SQ), max tick residual (SQ): 55.00000 0.49933 0.00291 0.01452
+Maximum absolute difference from supplied cap means: 0.016028 SQ
+sq_strokes.csv 12 aggregate rows checked 5369f1ab4af9fae9e2d762b20a25b48e2de69499763d9d395d25cb891d4d1a83
+cnc gain, SD, r, 95% limits, p, p range for 3 px 13.68257 13.16119 0.53916 4.26762 23.09752 0.00942 0.00319 0.0237
+quiet gain, SD, r, 95% limits, p, p range for 3 px 13.37474 14.28428 0.78892 3.15638 23.5931 0.01594 0.0061 0.03614
+noise gain, SD, r, 95% limits, p, p range for 3 px 10.06211 15.08634 0.81381 -0.73 20.85423 0.06416 0.02899 0.12314
+vowels gain, SD, r, 95% limits, p, p range for 3 px 9.37759 13.88744 0.86489 -0.55688 19.31207 0.06148 0.02557 0.12489
+paired 12 rows 420d4b594d8909911ace2a4a5e411fb18be57ddaedb09b7844bc5014ddb47e04
+paired.svg matches
+distance 12 rows ea1d26f77af365adaf80e99c295ec8bcdbc09ebaf2cbb7adafac0845c8c93144
+radii 28 rows 30c68492770645d3b7ad719eb609864c26f29316a77476f888775fd1a508fb74
+Vowel RMS marginal SEM, observed / required, largest uniform cap shift in px 7.910304 7.929745 0.103223
+scatter_witness 7 rows e95f06c12e5eae33cbfa614adbc5e1e12538bdbce92bc55895d222ecd013e154
+reader_comparison 12 rows 47fc337a32b0b9dd72f385f3316e92772369e28582add0a6bc239ee8e3168b30
+All four raw gain-correlation comparisons agree in direction of the discrepancy across two extractions.
+sq_agreement 12 rows b0d2228ef64d4b2ecbc131a623c7de49c433bf0b0f9644e8d1cd19ca2a57dd73
+paired_shift 12 rows eb148a0d61139c5210a52eaedbe91a8cc56d446acad47dcc213e3de627775d59
+Edge clipping and fixed versus variable calibration checks passed.
+reader_summary 4 rows cf6a95134d23fd73885d3781b86462365d3b38c502210d92cef656320e763968
+Independent reading checked against effect directions, counts, gains and eight change correlations.
+Aggregate overlap, uncertainty, mean change, and correlation-gap checks passed.
+shared_axis 7 rows e3fdff771849535e17414a34df1e0b6eebdf18c64b81e7899fb82cd160317f21
+crosschecks.svg matches
+All figure analysis commands exited 0.

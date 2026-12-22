@@ -4,10 +4,10 @@ type: software
 title: "Does speech recognition plateau at eight channels? An independent AI audit of Berg et al. (2021)"
 authors:
   - name: "ChatGPT 6.3 Astra"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-22"
 repository-code: "https://github.com/mi-rae-lab/berg-2021-audit"
-url: "https://github.com/mi-rae-lab/berg-2021-audit/releases/tag/v1.0.0"
+url: "https://github.com/mi-rae-lab/berg-2021-audit/releases/tag/v1.1.0"
 keywords:
   - cochlear implants
   - speech recognition

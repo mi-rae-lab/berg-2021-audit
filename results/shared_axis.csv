@@ -1,0 +1,8 @@
+doi,page,panel,outcome,maximum_cell_radius_px,zero_tick_shift_px,top_tick_shift_px,radius_exact_px,radius_px,active_constraints,dual_weights
+10.1121/10.0004244,2757,2a,cnc,7/100,7/100,7/100,7/100,0.07000000,zero-max top-max A006-low,71/400 129/400 1/200
+10.1121/10.0004244,2757,2b,quiet,0,0,0,0,0.00000000,zero-min zero-max top-min,1/2 1/2 0
+10.1121/10.0004244,2757,2c,noise,113/80,113/80,113/80,113/80,1.41250000,zero-max top-max A062-low,29/80 11/80 1/200
+10.1121/10.0004244,2757,2d,vowels,0,0,0,0,0.00000000,zero-min zero-max top-min,1/2 1/2 0
+10.1121/10.0004244,2758,3a,cnc_sq,639/200,711/196,-135/28,135/28,4.82142857,top-min A018-low A020-high,5/21 11/420 1/20
+10.1121/10.0004244,2758,3b,quiet_sq,221/100,221/100,221/100,221/100,2.21000000,zero-max top-max A049-low,51/400 149/400 1/20
+10.1121/10.0004244,2758,3c,noise_sq,1753/400,1753/400,1753/400,1753/400,4.38250000,zero-max top-max A077-low,133/400 67/400 1/20

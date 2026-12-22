@@ -1,0 +1,16 @@
+Rejected data/pages.csv / page via pdf_figures, exit 1
+Rejected data/bar_coordinates.csv / y_top via pdf_figures, exit 1
+Rejected data/scatter_moments.csv / r_down via pdf_figures, exit 1
+Rejected data/paired_moments.csv / dot_10_12 via paired, exit 1
+Rejected data/distance_moments.csv / dot_m_y10 via distance, exit 1
+Rejected data/alt-paired.csv / sd_gain_pp via recheck, exit 1
+Rejected data/sq_strokes.csv / stroke_mean via triangulate, exit 1
+Rejected data/reader/count_evidence.csv / start_at_or_below via reader_checks, exit 1
+Rejected results/distance.csv / graph_condition via crossplot, exit 1
+Rejected results/paired.csv / nominal_p via paired, exit 1
+Rejected results/radii.csv / radius_ratio via recheck, exit 1
+Rejected results/shared_axis.csv / radius_exact_px via shared_axis, exit 1
+Rejected results/scatter_witness.csv / vertical_L2_shift_pt via recheck, exit 1
+Rejected figures/crosschecks.svg / graphic bytes via crossplot, exit 1
+Rejected figures/paired.svg / graphic bytes via paired, exit 1
+Rejected wrong.pdf / wrong PDF bytes via pdf_figures, exit 1

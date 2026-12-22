@@ -1,0 +1,161 @@
+id,doi,page,pdf_page,section,source_location,table_page,table_location,figure_page,figure_panel,status,note
+A001,10.1121/10.0004244,2756,5,III opening,"right, first paragraph of III, final test",,,,,printed,
+A002,10.1121/10.0004244,2756,5,III.A,"right, cnc, channel",2757,"CNC words (RAU), channel block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A003,10.1121/10.0004244,2756,5,III.A,"right, cnc, distance",2757,"CNC words (RAU), distance block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A004,10.1121/10.0004244,2756,5,III.A,"right, cnc, mean, nominal 4",,,2757,2a,printed,Numeric value in text. Figure cross-reference only.
+A005,10.1121/10.0004244,2756,5,III.A,"right, cnc, mean, nominal 8",,,2757,2a,printed,Numeric value in text. Figure cross-reference only.
+A006,10.1121/10.0004244,2756,5,III.A,"right, cnc, mean, nominal 10",,,2757,2a,printed,Numeric value in text. Figure cross-reference only.
+A007,10.1121/10.0004244,2756,5,III.A,"right, cnc, mean, nominal 12",,,2757,2a,printed,Numeric value in text. Figure cross-reference only.
+A008,10.1121/10.0004244,2756,5,III.A,"right, cnc, posthoc, 8 vs 4",2757,"CNC words (RAU), post hoc",,,printed_and_table,Pair direction in table. Common p bound for three pairs in text.
+A009,10.1121/10.0004244,2756,5,III.A,"right, cnc, posthoc, 10 vs 4",2757,"CNC words (RAU), post hoc",,,printed_and_table,Pair direction in table. Common p bound for three pairs in text.
+A010,10.1121/10.0004244,2756,5,III.A,"right, cnc, posthoc, 12 vs 4",2757,"CNC words (RAU), post hoc",,,printed_and_table,Pair direction in table. Common p bound for three pairs in text.
+A011,10.1121/10.0004244,2756,5,III.A,"right, cnc, posthoc, 10 vs 8",2757,"CNC words (RAU), post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A012,10.1121/10.0004244,2756,5,III.A,"right, cnc, posthoc, 12 vs 8",2757,"CNC words (RAU), post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A013,10.1121/10.0004244,2756,5,III.A,"right, cnc, posthoc, 12 vs 10",2757,"CNC words (RAU), post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A014,10.1121/10.0004244,2758,7,III.E,"right, III.E paragraph 1, cnc",,,2759,4a,printed_and_figure_label,Panel r and p labels checked.
+A015,10.1121/10.0004244,2758-2759,7-8,III.E,"right end to left start, III.E paragraph 2, cnc",,,,,printed,"r on 2758, p on 2759."
+A016,10.1121/10.0004244,2756,5,III.A,"right, cnc_sq, channel",2757,"CNC SQ, channel block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A017,10.1121/10.0004244,2757,6,III.A,"left, cnc_sq, distance",2757,"CNC SQ, distance block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A018,10.1121/10.0004244,2756,5,III.A,"right, cnc_sq, mean, nominal 4",,,2758,3a,printed,Numeric value in text. Figure cross-reference only.
+A019,10.1121/10.0004244,2756,5,III.A,"right, cnc_sq, mean, nominal 8",,,2758,3a,printed,Numeric value in text. Figure cross-reference only.
+A020,10.1121/10.0004244,2756,5,III.A,"right, cnc_sq, mean, nominal 10",,,2758,3a,printed,Numeric value in text. Figure cross-reference only.
+A021,10.1121/10.0004244,2756,5,III.A,"right, cnc_sq, mean, nominal 12",,,2758,3a,printed,Numeric value in text. Figure cross-reference only.
+A022,10.1121/10.0004244,2757,6,III.A,"left, cnc_sq, posthoc, 8 vs 4",2757,"CNC SQ, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A023,10.1121/10.0004244,2757,6,III.A,"left, cnc_sq, posthoc, 10 vs 4",2757,"CNC SQ, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A024,10.1121/10.0004244,2757,6,III.A,"left, cnc_sq, posthoc, 12 vs 4",2757,"CNC SQ, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A025,10.1121/10.0004244,2757,6,III.A,"left, cnc_sq, posthoc, 10 vs 8",2757,"CNC SQ, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A026,10.1121/10.0004244,2757,6,III.A,"left, cnc_sq, posthoc, 12 vs 8",2757,"CNC SQ, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A027,10.1121/10.0004244,2757,6,III.A,"left, cnc_sq, posthoc, 12 vs 10",2757,"CNC SQ, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A028,10.1121/10.0004244,2758,7,III.E,"right, III.E paragraph 1, cnc_sq",,,2759,4b,printed_and_figure_label,Panel r and p labels checked.
+A029,10.1121/10.0004244,2759,8,III.E,"left, III.E paragraph 2, cnc_sq",,,,,printed,Unplotted gain correlation.
+A030,10.1121/10.0004244,2757,6,III.B,"left, quiet, channel",2757,"AzBio quiet (RAU), channel block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A031,10.1121/10.0004244,2757,6,III.B,"right, quiet, distance",2757,"AzBio quiet (RAU), distance block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A032,10.1121/10.0004244,2757,6,III.B,"left, quiet, mean, nominal 4",,,2757,2b,printed,Numeric value in text. Figure cross-reference only.
+A033,10.1121/10.0004244,2757,6,III.B,"left, quiet, mean, nominal 8",,,2757,2b,printed,Numeric value in text. Figure cross-reference only.
+A034,10.1121/10.0004244,2757,6,III.B,"left, quiet, mean, nominal 10",,,2757,2b,printed,Numeric value in text. Figure cross-reference only.
+A035,10.1121/10.0004244,2757,6,III.B,"left, quiet, mean, nominal 12",,,2757,2b,printed,Numeric value in text. Figure cross-reference only.
+A036,10.1121/10.0004244,2757,6,III.B,"right, quiet, posthoc, 8 vs 4",2757,"AzBio quiet (RAU), post hoc",,,printed_and_table,Pair direction in table. Common p bound for three pairs in text.
+A037,10.1121/10.0004244,2757,6,III.B,"right, quiet, posthoc, 10 vs 4",2757,"AzBio quiet (RAU), post hoc",,,printed_and_table,Pair direction in table. Common p bound for three pairs in text.
+A038,10.1121/10.0004244,2757,6,III.B,"right, quiet, posthoc, 12 vs 4",2757,"AzBio quiet (RAU), post hoc",,,printed_and_table,Pair direction in table. Common p bound for three pairs in text.
+A039,10.1121/10.0004244,2757,6,III.B,"right, quiet, posthoc, 10 vs 8",2757,"AzBio quiet (RAU), post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A040,10.1121/10.0004244,2757,6,III.B,"right, quiet, posthoc, 12 vs 8",2757,"AzBio quiet (RAU), post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A041,10.1121/10.0004244,2757,6,III.B,"right, quiet, posthoc, 12 vs 10",2757,"AzBio quiet (RAU), post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A042,10.1121/10.0004244,2758,7,III.E,"right, III.E paragraph 1, quiet",,,2759,4c,printed_and_figure_label,Panel r and p labels checked.
+A043,10.1121/10.0004244,2759,8,III.E,"left, III.E paragraph 2, quiet",,,,,printed,Unplotted gain correlation.
+A044,10.1121/10.0004244,2757,6,III.B,"right, quiet_sq, channel",2757,"AzBio quiet SQ, channel block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A045,10.1121/10.0004244,2757,6,III.B,"right, quiet_sq, distance",2757,"AzBio quiet SQ, distance block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A046,10.1121/10.0004244,2757,6,III.B,"right, quiet_sq, mean, nominal 4",,,2758,3b,printed,Numeric value in text. Figure cross-reference only.
+A047,10.1121/10.0004244,2757,6,III.B,"right, quiet_sq, mean, nominal 8",,,2758,3b,printed,Numeric value in text. Figure cross-reference only.
+A048,10.1121/10.0004244,2757,6,III.B,"right, quiet_sq, mean, nominal 10",,,2758,3b,printed,Numeric value in text. Figure cross-reference only.
+A049,10.1121/10.0004244,2757,6,III.B,"right, quiet_sq, mean, nominal 12",,,2758,3b,printed,Numeric value in text. Figure cross-reference only.
+A050,10.1121/10.0004244,2757,6,III.B,"right, quiet_sq, posthoc, 8 vs 4",2757,"AzBio quiet SQ, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A051,10.1121/10.0004244,2757,6,III.B,"right, quiet_sq, posthoc, 10 vs 4",2757,"AzBio quiet SQ, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A052,10.1121/10.0004244,2757,6,III.B,"right, quiet_sq, posthoc, 12 vs 4",2757,"AzBio quiet SQ, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A053,10.1121/10.0004244,2758,7,III.B,"left, quiet_sq, posthoc, 10 vs 8",2757,"AzBio quiet SQ, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A054,10.1121/10.0004244,2757-2758,6-7,III.B,"right end to left start, quiet_sq, posthoc, 12 vs 8",2757,"AzBio quiet SQ, post hoc",,,printed_and_table,"Pair on 2757, p on 2758. See conflicting discussion on 2760."
+A055,10.1121/10.0004244,2758,7,III.B,"left, quiet_sq, posthoc, 12 vs 10",2757,"AzBio quiet SQ, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A056,10.1121/10.0004244,2758,7,III.E,"right, III.E paragraph 1, quiet_sq",,,2759,4d,printed_and_figure_label,Panel r and p labels checked.
+A057,10.1121/10.0004244,2759,8,III.E,"left, III.E paragraph 2, quiet_sq",,,,,printed,Unplotted gain correlation.
+A058,10.1121/10.0004244,2758,7,III.C,"left, noise, channel",2757,"AzBio noise (RAU), channel block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A059,10.1121/10.0004244,2758,7,III.C,"left, noise, distance",2757,"AzBio noise (RAU), distance block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A060,10.1121/10.0004244,2758,7,III.C,"left, noise, mean, nominal 4",,,2757,2c,printed,Numeric value in text. Figure cross-reference only.
+A061,10.1121/10.0004244,2758,7,III.C,"left, noise, mean, nominal 8",,,2757,2c,printed,Numeric value in text. Figure cross-reference only.
+A062,10.1121/10.0004244,2758,7,III.C,"left, noise, mean, nominal 10",,,2757,2c,printed,Numeric value in text. Figure cross-reference only.
+A063,10.1121/10.0004244,2758,7,III.C,"left, noise, mean, nominal 12",,,2757,2c,printed,Numeric value in text. Figure cross-reference only.
+A064,10.1121/10.0004244,2758,7,III.C,"left, noise, posthoc, 8 vs 4",2757,"AzBio noise (RAU), post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A065,10.1121/10.0004244,2758,7,III.C,"left, noise, posthoc, 10 vs 4",2757,"AzBio noise (RAU), post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A066,10.1121/10.0004244,2758,7,III.C,"left, noise, posthoc, 12 vs 4",2757,"AzBio noise (RAU), post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A067,10.1121/10.0004244,2758,7,III.C,"left, noise, posthoc, 10 vs 8",2757,"AzBio noise (RAU), post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A068,10.1121/10.0004244,2758,7,III.C,"left, noise, posthoc, 12 vs 8",2757,"AzBio noise (RAU), post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A069,10.1121/10.0004244,2758,7,III.C,"left, noise, posthoc, 12 vs 10",2757,"AzBio noise (RAU), post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A070,10.1121/10.0004244,2758,7,III.E,"right, III.E paragraph 1, noise",,,2759,4e,printed_and_figure_label,Panel r and p labels checked.
+A071,10.1121/10.0004244,2759,8,III.E,"left, III.E paragraph 2, noise",,,,,printed,Unplotted gain correlation.
+A072,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, channel",2757,"AzBio noise SQ, channel block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A073,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, distance",2757,"AzBio noise SQ, distance block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A074,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, mean, nominal 4",,,2758,3c,printed,Text below stated scale floor. Panel 3c includes plotted zero ratings.
+A075,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, mean, nominal 8",,,2758,3c,printed,Numeric value in text. Figure cross-reference only.
+A076,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, mean, nominal 10",,,2758,3c,printed,Numeric value in text. Figure cross-reference only.
+A077,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, mean, nominal 12",,,2758,3c,printed,Numeric value in text. Figure cross-reference only.
+A078,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, posthoc, 8 vs 4",2757,"AzBio noise SQ, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A079,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, posthoc, 10 vs 4",2757,"AzBio noise SQ, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A080,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, posthoc, 12 vs 4",2757,"AzBio noise SQ, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A081,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, posthoc, 10 vs 8",2757,"AzBio noise SQ, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A082,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, posthoc, 12 vs 8",2757,"AzBio noise SQ, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A083,10.1121/10.0004244,2758,7,III.C,"left, noise_sq, posthoc, 12 vs 10",2757,"AzBio noise SQ, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A084,10.1121/10.0004244,2758,7,III.E,"right, III.E paragraph 1, noise_sq",,,2759,4f,printed_and_figure_label,Panel r and p labels checked.
+A085,10.1121/10.0004244,2759,8,III.E,"left, III.E paragraph 2, noise_sq",,,,,printed,Unplotted gain correlation.
+A086,10.1121/10.0004244,2758,7,III.D,"right, vowels, channel",2757,"Vowels, channel block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A087,10.1121/10.0004244,2758,7,III.D,"right, vowels, distance",2757,"Vowels, distance block",,,printed_and_table,"Table gives df, F and p. Text also gives partial eta squared."
+A088,10.1121/10.0004244,2758,7,III.D,"left, vowels, mean, nominal 4",,,2757,2d,printed,Numeric value in text. Figure cross-reference only.
+A089,10.1121/10.0004244,2758,7,III.D,"left, vowels, mean, nominal 8",,,2757,2d,printed,Numeric value in text. Figure cross-reference only.
+A090,10.1121/10.0004244,2758,7,III.D,"left, vowels, mean, nominal 10",,,2757,2d,printed,Numeric value in text. Figure cross-reference only.
+A091,10.1121/10.0004244,2758,7,III.D,"left, vowels, mean, nominal 12",,,2757,2d,printed,Numeric value in text. Figure cross-reference only.
+A092,10.1121/10.0004244,2758,7,III.D,"right, vowels, posthoc, 8 vs 4",2757,"Vowels, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A093,10.1121/10.0004244,2758,7,III.D,"right, vowels, posthoc, 10 vs 4",2757,"Vowels, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A094,10.1121/10.0004244,2758,7,III.D,"right, vowels, posthoc, 12 vs 4",2757,"Vowels, post hoc",,,printed_and_table,Pair direction in table. Pair p in text.
+A095,10.1121/10.0004244,2758,7,III.D,"right, vowels, posthoc, 10 vs 8",2757,"Vowels, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A096,10.1121/10.0004244,2758,7,III.D,"right, vowels, posthoc, 12 vs 8",2757,"Vowels, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A097,10.1121/10.0004244,2758,7,III.D,"right, vowels, posthoc, 12 vs 10",2757,"Vowels, post hoc",,,collective_statement,Unlisted among significant pairs. Text covers other pairs collectively. No numeric p.
+A098,10.1121/10.0004244,2758,7,III.E,"right, III.E paragraph 1, vowels",,,2759,4g,printed_and_figure_label,Panel r and p labels checked.
+A099,10.1121/10.0004244,2759,8,III.E,"left, III.E paragraph 2, vowels",,,,,printed,Unplotted gain correlation.
+A100,10.1121/10.0004244,2754,3,II.A,"right, II.A, enrolled, enrolled",,,,,printed,
+A101,10.1121/10.0004244,2754,3,II.A,"right, II.A, Concert, enrolled",,,,,printed,
+A102,10.1121/10.0004244,2754,3,II.A,"right, II.A, Synchrony, enrolled",,,,,printed,
+A103,10.1121/10.0004244,2754,3,II.A,"right, II.A, Synchrony2, enrolled",,,,,printed,
+A104,10.1121/10.0004244,2754,3,II.A,"right, II.A, STANDARD, enrolled",,,,,printed,Prose array counts collectively conflict with Table I.
+A105,10.1121/10.0004244,2754,3,II.A,"right, II.A, FLEX28, enrolled",,,,,printed,Prose array counts collectively conflict with Table I.
+A106,10.1121/10.0004244,2755,4,II.A,"upper, Table I",2755,"participant rows, array, STANDARD",,,recounted,Aggregate count of entries. No such count printed in the table.
+A107,10.1121/10.0004244,2755,4,II.A,"upper, Table I",2755,"participant rows, array, FLEX28",,,recounted,Aggregate count of entries. No such count printed in the table.
+A108,10.1121/10.0004244,2755,4,II.A,"upper, Table I",2755,"participant rows, clinical active count, 11 clinical contacts",,,recounted,Aggregate count of entries. No such count printed in the table.
+A109,10.1121/10.0004244,2755,4,II.A,"upper, Table I",2755,"participant rows, clinical active count, 12 clinical contacts",,,recounted,Aggregate count of entries. No such count printed in the table.
+A110,10.1121/10.0004244,2755,4,II.A,"upper, Table I",2755,"mean row, experience",,,printed,
+A111,10.1121/10.0004244,2755,4,II.A,"upper, Table I",2755,"mean row, all-contact distance",,,printed,
+A112,10.1121/10.0004244,2755,4,II.A,"upper, Table I",2755,"mean row, insertion depth",,,printed,Mean of displayed integer depths is 516.5 degrees. Table prints 516.
+A113,10.1121/10.0004244,2755,4,II.A,"upper, Table I",2755,"mean row, age",,,printed,
+A114,10.1121/10.0004244,2755,4,II.A,"upper, Table I",2755,"mean row, noise clinical",,,printed,
+A115,10.1121/10.0004244,2754,3,II.A,"right, II.A, experience, entry minimum",,,,,printed,
+A116,10.1121/10.0004244,2754,3,II.A,"right, II.A, clinical contacts, entry minimum",,,,,printed,
+A117,10.1121/10.0004244,2754,3,II.A,"right, II.A, noise, entry minimum FS4 +5 dB SNR",,,,,printed,
+A118,10.1121/10.0004244,2754,3,II.A,"right, II.A, overall length, STANDARD",,,,,printed,
+A119,10.1121/10.0004244,2754,3,II.A,"right, II.A, active span, STANDARD",,,,,printed,
+A120,10.1121/10.0004244,2754,3,II.A,"right, II.A, pitch, STANDARD",,,,,printed,
+A121,10.1121/10.0004244,2754,3,II.A,"right, II.A, overall length, FLEX28",,,,,printed,
+A122,10.1121/10.0004244,2754,3,II.A,"right, II.A, active span, FLEX28",,,,,printed,
+A123,10.1121/10.0004244,2754,3,II.A,"right, II.A, pitch, FLEX28",,,,,printed,
+A124,10.1121/10.0004244,2755,4,II.B,"left below Table I, HDCIS map counts",,,2755,1,printed,
+A125,10.1121/10.0004244,2756,5,II.B,"left, II.B, input range",,,2755,1,printed,Sentence begins on 2755. Range printed on 2756.
+A126,10.1121/10.0004244,2756,5,II.B,"left, II.B, aided thresholds",,,,,printed,
+A127,10.1121/10.0004244,2756,5,II.B,"left, II.B, aided frequencies",,,,,printed,
+A128,10.1121/10.0004244,2756,5,II.B,"left, II.B, SNR",,,,,printed,
+A129,10.1121/10.0004244,2756,5,II.B,"left, II.B, babble",,,,,printed,
+A130,10.1121/10.0004244,2756,5,II.B,"left, II.B, CNC list",,,,,printed,
+A131,10.1121/10.0004244,2756,5,II.B,"left, II.B, AzBio list",,,,,printed,
+A132,10.1121/10.0004244,2756,5,II.B,"left, II.B, SQ scale",,,,,printed,Scale endpoints conflict with A074 and plotted zeros in Fig. 3.
+A133,10.1121/10.0004244,2756,5,II.B,"left, II.B, vowel set",,,,,printed,
+A134,10.1121/10.0004244,2756,5,II.B,"right, top, II.B, duration",,,,,printed,
+A135,10.1121/10.0004244,2756,5,II.B,"right, top, II.B, target",,,,,printed,
+A136,10.1121/10.0004244,2756,5,II.B,"right, top, II.B, distance",,,,,printed,
+A137,10.1121/10.0004244,2756,5,II.B,"right, top, II.B, azimuth",,,,,printed,
+A138,10.1121/10.0004244,2757,6,III,"upper, Table II",2757,post hoc column heading,,,printed,Procedure also identified in III on 2756.
+A139,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, recognition threshold, improvement",,,,,printed,
+A140,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, cnc, improved count",,,,,printed,
+A141,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, cnc, improvement range",,,,,printed,
+A142,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, quiet, improved count",,,,,printed,
+A143,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, quiet, improvement range",,,,,printed,
+A144,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, noise, improved count",,,,,printed,
+A145,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, noise, improvement range",,,,,printed,
+A146,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, vowels, improved count",,,,,printed,
+A147,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, vowels, improvement range",,,,,printed,
+A148,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, noise, decreased count",,,,,printed,Broader above-eight wording retained.
+A149,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, noise, decrease range",,,,,printed,Broader above-eight wording retained.
+A150,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, other recognition, decreased count",,,,,printed,
+A151,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, cnc_sq, higher rating",,,,,printed,
+A152,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, cnc_sq, lower rating",,,,,printed,
+A153,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, quiet_sq, higher rating",,,,,printed,
+A154,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, quiet_sq, lower rating",,,,,printed,
+A155,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, noise_sq, higher rating",,,,,printed,
+A156,10.1121/10.0004244,2760,9,IV.A,"left, IV.A, noise_sq, lower rating",,,,,printed,
+A157,10.1121/10.0004244,2760,9,IV.A,"right, IV.A, all outcomes, improve on all seven",,,,,printed,Broader above-eight wording retained.
+A158,10.1121/10.0004244,2760,9,IV.A,"right, IV.A, all outcomes, improve on five or six",,,,,printed,Broader above-eight wording retained.
+A159,10.1121/10.0004244,2760,9,IV.A,"right, IV.A, all outcomes, decrease on all",,,,,printed,Broader above-eight wording retained.
+A160,10.1121/10.0004244,2761,10,IV.C,"right, IV.C, third bullet",,,,,printed,Summary across measures. No independent test supplied.

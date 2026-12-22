@@ -32,6 +32,12 @@ The paper uses 10% for individual speech changes. We examine a point-scale readi
 
 For a two-sided paired t test at .05 with ten Gaussian differences, 80% power requires approximately **0.996 paired SD**. With a Bonferroni family of six, it requires 1.371. The [design grid](results/power.csv) solves a noncentral F power equation with numerator 1, error n−1, noncentrality n times squared standardized gain. It uses no observed effect as power evidence.
 
+## What the PDF contributes
+
+The [paired traces](PAIRED.md) yield additional descriptive estimates of covariance. Under a simple raw-scale paired model the 8-to-12 results require symmetric equivalence margins wider than roughly 21.31, 21.66, 18.81 and 17.43 points, respectively. Those values come from estimated 90% intervals and have no standing as clinical benchmarks. No task meets a ten-point equivalence criterion in that calculation. A nominal paired difference can be significant even while a different analysis does not reject.
+
+The [independent recognition pass](RECOGNITION_RECHECK.md) estimates five gains at or above ten points on each task. The noise count and maximum, and the vowel count, warrant clarification. The following older bounds deliberately use the reported values. They describe a conditional scenario. Do not combine them with a conflicting digitization as if both were known to describe the same observations.
+
 ## Individual variation places partial bounds on uncertainty
 
 [Section IV](https://pmc.ncbi.nlm.nih.gov/articles/PMC8062138/) gives threshold counts and ranges for 8 → 12. Five listeners improved on words (20–40%), five in quiet (12–36%), four in noise (17–25%) and six on vowels (13–31%). Two declined in noise by 12–18% beyond eight. Nine listeners improving on some measure is a union across tasks. Marginals cannot identify individual trajectories or stable responder types. A participant can improve on one task and decline on another.

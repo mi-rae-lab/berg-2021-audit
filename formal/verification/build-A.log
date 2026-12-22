@@ -8,15 +8,16 @@ Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
 
 $ lake build Berg
 exit 0
-✔ [5795/5811] Built Berg.Effect (1.4s)
-✔ [5797/5811] Built Berg.Design (1.0s)
-✔ [5799/5811] Built Berg.Tail (1.3s)
-✔ [5801/5811] Built Berg.Identification (1.4s)
-✔ [5803/5811] Built Berg.Three (1.5s)
-✔ [5805/5811] Built Berg.Wilks (1.6s)
-✔ [5807/5811] Built Berg.Law (1.2s)
-✔ [5809/5811] Built Berg (1.2s)
-Build completed successfully (5811 jobs).
+✔ [5795/5813] Built Berg.Effect (1.4s)
+✔ [5797/5813] Built Berg.Design (967ms)
+✔ [5799/5813] Built Berg.Tail (1.3s)
+✔ [5801/5813] Built Berg.Figures (1.6s)
+✔ [5803/5813] Built Berg.Three (1.5s)
+✔ [5805/5813] Built Berg.Identification (1.5s)
+✔ [5807/5813] Built Berg.Wilks (1.6s)
+✔ [5809/5813] Built Berg.Law (1.2s)
+✔ [5811/5813] Built Berg (1.2s)
+Build completed successfully (5813 jobs).
 
 $ lake env leanchecker --verbose Berg
 exit 0
@@ -27,12 +28,16 @@ replaying Berg.Identification
 replaying Berg.Tail
 replaying Berg.Law
 replaying Berg.Design
+replaying Berg.Figures
 replaying Berg.Effect
 
 $ lake env lean -DwarningAsError=true Berg/Design.lean
 exit 0
 
 $ lake env lean -DwarningAsError=true Berg/Effect.lean
+exit 0
+
+$ lake env lean -DwarningAsError=true Berg/Figures.lean
 exit 0
 
 $ lake env lean -DwarningAsError=true Berg/Identification.lean
@@ -455,8 +460,66 @@ has type
   Module.finrank ℝ ↥(Submodule.span ℝ (Set.range blocked)) = 13
 but is expected to have type
   Module.finrank ℝ ↥(Submodule.span ℝ (Set.range blocked)) = 5
+Mutants.lean:54:117: error: Type mismatch
+  noise_twelve_radius
+has type
+  ∀ (e : ℝ), (∃ t, 67 / 20 ≤ t ∧ t ≤ 69 / 20 ∧ barReading 10 (1925 / 2) (1107 / 2) 810 (1717 / 2) e t) ↔ 1753 / 400 ≤ e
+but is expected to have type
+  ∀ (e : ℝ), (∃ t, 67 / 20 ≤ t ∧ t ≤ 69 / 20 ∧ barReading 10 (1925 / 2) (1107 / 2) 810 (1717 / 2) e t) ↔ 1752 / 400 ≤ e
+Mutants.lean:55:103: error: Type mismatch
+  noise_four_radius
+has type
+  ∀ (e : ℝ), (∃ t, 1 ≤ t ∧ t ≤ 10 ∧ barReading 10 (1925 / 2) (1107 / 2) 929 956 e t) ↔ 209 / 20 ≤ e
+but is expected to have type
+  ∀ (e : ℝ), (∃ t, 1 ≤ t ∧ t ≤ 10 ∧ barReading 10 (1925 / 2) (1107 / 2) 929 956 e t) ↔ 210 / 20 ≤ e
+Mutants.lean:56:87: error: Type mismatch
+  trace_variance
+has type
+  ∀ (x : Listener → ℝ), 9 * traceSD x ^ 2 = ∑ i, x i ^ 2 - (∑ i, x i) ^ 2 / 10
+but is expected to have type
+  ∀ (x : Listener → ℝ), 10 * traceSD x ^ 2 = ∑ i, x i ^ 2 - (∑ i, x i) ^ 2 / 10
+Mutants.lean:57:191: error: Type mismatch
+  (trace_gain_moments x y k).right
+has type
+  (traceSD fun i => k * (y i - x i)) ^ 2 =
+    k ^ 2 / 9 * (∑ i, x i ^ 2 + ∑ i, y i ^ 2 - 2 * ∑ i, x i * y i - (∑ i, y i - ∑ i, x i) ^ 2 / 10)
+but is expected to have type
+  (traceSD fun i => k * (y i - x i)) ^ 2 =
+    k ^ 2 / 9 * (∑ i, x i ^ 2 + ∑ i, y i ^ 2 + 2 * ∑ i, x i * y i - (∑ i, y i - ∑ i, x i) ^ 2 / 10)
+Mutants.lean:58:145: error: Type mismatch
+  trace_sd_bounds
+has type
+  ∀ (x y : Listener → ℝ),
+    (|traceSD x - traceSD y| ≤ traceSD fun i => y i - x i) ∧ (traceSD fun i => y i - x i) ≤ traceSD x + traceSD y
+but is expected to have type
+  ∀ (x y : Listener → ℝ),
+    (|traceSD x - traceSD y| ≤ traceSD fun i => y i - x i) ∧ (traceSD fun i => y i - x i) ≥ traceSD x + traceSD y
+Mutants.lean:59:159: error: Type mismatch
+  trace_error_bounds
+has type
+  ∀ (x y : Listener → ℝ) {b : ℝ},
+    0 ≤ b →
+      (∀ (i : Listener), |y i - x i| ≤ b) → |traceMean y - traceMean x| ≤ b ∧ |traceSD x - traceSD y| ≤ b * √(10 / 9)
+but is expected to have type
+  ∀ (x y : Listener → ℝ) {b : ℝ},
+    0 ≤ b →
+      (∀ (i : Listener), |y i - x i| ≤ b) → |traceMean y - traceMean x| ≤ b ∧ |traceSD x - traceSD y| ≤ b * √(9 / 10)
+Mutants.lean:60:168: error: Type mismatch
+  forced_gain
+has type
+  ∀ (x y : Listener → ℝ) (L H : ℝ), 5 ≤ {i | x i ≤ L}.card → 6 ≤ {i | H ≤ y i}.card → ∃ i, H - L ≤ y i - x i
+but is expected to have type
+  ∀ (x y : Listener → ℝ) (L H : ℝ), 5 ≤ {i | x i ≤ L}.card → 5 ≤ {i | H ≤ y i}.card → ∃ i, H - L ≤ y i - x i
+Mutants.lean:61:178: error: Type mismatch
+  forced_gain_threshold
+has type
+  ∀ (x y : Listener → ℝ),
+    5 ≤ {i | x i ≤ 19 / 2}.card → 6 ≤ {i | 71 / 2 ≤ y i}.card → ∃ i, 26 ≤ y i - x i ∧ 51 / 2 < y i - x i
+but is expected to have type
+  ∀ (x y : Listener → ℝ),
+    5 ≤ {i | x i ≤ 19 / 2}.card → 6 ≤ {i | 71 / 2 ≤ y i}.card → ∃ i, 26 ≤ y i - x i ∧ 53 / 2 < y i - x i
 
-$ lake env leanexport Berg -- Berg.pooled_rank Berg.block_value Berg.blocked_independent Berg.blocked_rank Berg.adjusted_rank Berg.residual_dimensions Berg.scatter_psd Berg.paired_variance Berg.heterogeneity Berg.separate_equivalence Berg.ss_identity Berg.df_identity Berg.inverse_df Berg.scale_invariance Berg.compare_to_odds Berg.interval_iff Berg.cnc_interval Berg.cnc_decision Berg.cnc_sq_interval Berg.cnc_sq_decision Berg.quiet_interval Berg.quiet_decision Berg.quiet_sq_interval Berg.quiet_sq_decision Berg.noise_interval Berg.noise_decision Berg.noise_sq_interval Berg.noise_sq_decision Berg.vowels_interval Berg.vowels_decision Berg.quiet_sq_center Berg.common_iff Berg.common_integer Berg.all_integer_pairs Berg.arbitrarily_large Berg.ratio_bounds Berg.unique_with_tail Berg.log_tangent Berg.envelope_bound Berg.unique_integer_reference Berg.variable_derivative Berg.reference_of_coordinate Berg.law_three Berg.law_four Berg.massDerivative Berg.massIntegral Berg.normalizedU Berg.increasingU Berg.coordinateU Berg.sfContinuous Berg.sfDecreases Berg.sfPositiveOrZero Berg.sfCertificate Berg.bracket Berg.criticalBracket Berg.criticalFive Berg.jointCnc Berg.jointCncSQ Berg.jointQuiet Berg.jointQuietSQ Berg.jointNoise Berg.jointNoiseSQ Berg.jointVowels Berg.kernel3Continuous Berg.lower3 Berg.upper3 Berg.vowelPExcluded Berg.rao_df Berg.rao_ratio Berg.rao_lambda Berg.wilks_and_cube_root Berg.wilks_F_share
+$ lake env leanexport Berg -- Berg.pooled_rank Berg.block_value Berg.blocked_independent Berg.blocked_rank Berg.adjusted_rank Berg.residual_dimensions Berg.scatter_psd Berg.paired_variance Berg.heterogeneity Berg.separate_equivalence Berg.ss_identity Berg.df_identity Berg.inverse_df Berg.scale_invariance Berg.compare_to_odds Berg.interval_iff Berg.cnc_interval Berg.cnc_decision Berg.cnc_sq_interval Berg.cnc_sq_decision Berg.quiet_interval Berg.quiet_decision Berg.quiet_sq_interval Berg.quiet_sq_decision Berg.noise_interval Berg.noise_decision Berg.noise_sq_interval Berg.noise_sq_decision Berg.vowels_interval Berg.vowels_decision Berg.quiet_sq_center Berg.common_iff Berg.common_integer Berg.all_integer_pairs Berg.arbitrarily_large Berg.bar_reading_iff Berg.noise_twelve_radius Berg.noise_four_radius Berg.trace_variance Berg.trace_gain_moments Berg.trace_sd_bounds Berg.trace_error_bounds Berg.forced_gain Berg.forced_gain_threshold Berg.ratio_bounds Berg.unique_with_tail Berg.log_tangent Berg.envelope_bound Berg.unique_integer_reference Berg.variable_derivative Berg.reference_of_coordinate Berg.law_three Berg.law_four Berg.massDerivative Berg.massIntegral Berg.normalizedU Berg.increasingU Berg.coordinateU Berg.sfContinuous Berg.sfDecreases Berg.sfPositiveOrZero Berg.sfCertificate Berg.bracket Berg.criticalBracket Berg.criticalFive Berg.jointCnc Berg.jointCncSQ Berg.jointQuiet Berg.jointQuietSQ Berg.jointNoise Berg.jointNoiseSQ Berg.jointVowels Berg.kernel3Continuous Berg.lower3 Berg.upper3 Berg.vowelPExcluded Berg.rao_df Berg.rao_ratio Berg.rao_lambda Berg.wilks_and_cube_root Berg.wilks_F_share
 exit 0
 
 $ leanchecker --from-export export.ndjson
@@ -472,17 +535,17 @@ exit 0
 
 $ con-ron export.ndjson
 exit 0
-con-ron: accepted 43153 declarations (--verified)
+con-ron: accepted 43246 declarations (--verified)
 
 $ con-leche export.ndjson
 exit 0
-con-leche: stats: phases: parse 1.2s (index 0.1s), check 2.9s
-con-leche: stats: check pool: 2.975s wall, 32 workers, 43153 records, busy 93.914s (98.6%); tail 0.031s after the last start, 32 busy then, 0.328s worker-time in it (32.7%)
-con-leche: stats: peak RSS 0.54 GiB
-con-leche: accepted 43153 declarations (--verified)
+con-leche: stats: phases: parse 1.5s (index 0.0s), check 2.8s
+con-leche: stats: check pool: 2.884s wall, 32 workers, 43246 records, busy 91.142s (98.7%); tail 0.032s after the last start, 32 busy then, 0.340s worker-time in it (33.2%)
+con-leche: stats: peak RSS 0.55 GiB
+con-leche: accepted 43246 declarations (--verified)
 
 $ lean4lean --import export.ndjson
 exit 0
-checked 43150 declarations
+checked 43243 declarations
 
-50 matched controls accepted and 50 altered claims rejected.
+58 matched controls accepted and 58 altered claims rejected.

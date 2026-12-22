@@ -25,13 +25,15 @@ def inputs(names):
             if dest.startswith(('http:','https:','#')):continue
             assert (root/dest.split('#')[0]).exists(),(doc.name,dest)
             links+=1
-    for svg in (root/'figures').glob('*.svg'):
+    pictures=list((root/'figures').glob('*.svg'))
+    assert len(pictures)==6
+    for svg in pictures:
         tags=ET.parse(svg)
         for node in tags.iter():
             assert not node.tag.endswith(('script','foreignObject','image'))
             for k,v in node.attrib.items():
                 if k.endswith('href'):assert v.startswith('#')
-    print('Environment pins, plan digest,',links,'local document references and four standalone SVGs checked.',flush=True)
+    print('Environment pins, plan digest,',links,'local document references and six standalone SVGs checked.',flush=True)
     for p in (root/s for s in names if s.endswith(".csv")):
         with p.open(newline='') as fp:
             rows=list(csv.reader(fp))
@@ -48,6 +50,20 @@ def execute(args):
         for name in ['reviewer_A','audit','sensitivity','models','model_search','figures','negative']:
             print('Running',name,flush=True)
             sp.run([sys.executable,'-B','scripts/'+name+'.py'],cwd=temp,env=env,check=True)
+        for name in ('pdf_figures','paired','distance','recheck','triangulate','reader_checks',
+                     'check_aggregates','shared_axis','crossplot','graph_negative'):
+            extra=['data/source_A.csv'] if name=='distance' else []
+            print('Running',name,flush=True)
+            sp.run([sys.executable,'-B','scripts/'+name+'.py',*extra],cwd=temp,env=env,check=True)
+        if args.pdf:
+            file=args.pdf.resolve(strict=True)
+            for name,extra in [('pdf_figures',['--pdf',file]),('diagnostic',[file]),
+                               ('sq_strokes',[file,'--bars','results/bars.csv'])]:
+                print('Checking supplied PDF with',name,flush=True)
+                sp.run([sys.executable,'-B','scripts/'+name+'.py',*extra],cwd=temp,env=env,check=True)
+            print('Source PDF verification passed.',flush=True)
+        else:
+            print('Source PDF omitted. Checked archived aggregate inputs only.',flush=True)
         count=0
         for folder in ['results','figures']:
             for path in (root/folder).iterdir():
@@ -65,6 +81,7 @@ def execute(args):
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Assertions required')
     ap=argparse.ArgumentParser()
+    ap.add_argument('--pdf',type=Path,help='Matching local journal PDF for direct page, raster and vector checks')
     ap.add_argument('--cache',type=Path)
     ap.add_argument('--full',action='store_true')
     ap.add_argument('--r',action='store_true')

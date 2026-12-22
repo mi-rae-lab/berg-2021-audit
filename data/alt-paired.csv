@@ -1,0 +1,13 @@
+doi,page,panel,outcome,method,n,from,to,mean_from_pct,mean_to_pct,sd_from_pp,sd_to_pp,var_from_pp2,var_to_pp2,cov_pp2,r_pair,gain_pp,sd_gain_pp,r_distance_to,r_distance_gain,r_lower_sensitivity,r_upper_sensitivity
+10.1121/10.0004244,2757,2a,CNC,graph estimate by marker and connecting line,10,8,10,60.4,64.6,15.515,12.331,240.711,152.044,88.622,0.463,4.2,14.68,0.158,0.437,0.255,0.603
+10.1121/10.0004244,2757,2a,CNC,graph estimate by marker and connecting line,10,8,12,60.4,74.1,15.515,9.758,240.711,95.211,81.956,0.541,13.7,13.115,-0.393,0.049,-0.163,0.258
+10.1121/10.0004244,2757,2a,CNC,graph estimate by marker and connecting line,10,10,12,64.6,74.1,12.331,9.758,152.044,95.211,45.044,0.374,9.5,12.537,-0.393,-0.461,-0.644,-0.257
+10.1121/10.0004244,2757,2b,AzBio quiet,graph estimate by marker and connecting line,10,8,10,73.064,78.768,20.005,13.394,400.216,179.399,227.056,0.847,5.704,11.203,-0.305,0.492,0.271,0.685
+10.1121/10.0004244,2757,2b,AzBio quiet,graph estimate by marker and connecting line,10,8,12,73.064,86.677,20.005,8.866,400.216,78.61,138.966,0.783,13.613,14.174,-0.383,0.438,0.251,0.608
+10.1121/10.0004244,2757,2b,AzBio quiet,graph estimate by marker and connecting line,10,10,12,78.768,86.677,13.394,8.866,179.399,78.61,109.41,0.921,7.909,6.26,-0.383,0.111,-0.279,0.484
+10.1121/10.0004244,2757,2c,AzBio noise,graph estimate by marker and connecting line,10,8,10,26.805,26.929,25.733,23.262,662.201,541.101,580.254,0.969,0.124,6.542,-0.752,0.48,0.121,0.77
+10.1121/10.0004244,2757,2c,AzBio noise,graph estimate by marker and connecting line,10,8,12,26.805,36.826,25.733,23.329,662.201,544.23,486.708,0.811,10.021,15.265,-0.715,0.259,0.073,0.437
+10.1121/10.0004244,2757,2c,AzBio noise,graph estimate by marker and connecting line,10,10,12,26.929,36.826,23.262,23.329,541.101,544.23,492.227,0.907,9.896,10.044,-0.715,0.082,-0.179,0.337
+10.1121/10.0004244,2757,2d,Vowels,graph estimate by marker and connecting line,10,8,10,37.396,42.604,27.541,21.879,758.501,478.671,580.802,0.964,5.207,8.693,-0.701,0.702,0.464,0.879
+10.1121/10.0004244,2757,2d,Vowels,graph estimate by marker and connecting line,10,8,12,37.396,46.898,27.541,25.052,758.501,627.602,596.933,0.865,9.502,13.865,-0.716,0.254,0.053,0.444
+10.1121/10.0004244,2757,2d,Vowels,graph estimate by marker and connecting line,10,10,12,42.604,46.898,21.879,25.052,478.671,627.602,486.046,0.887,4.295,11.584,-0.716,-0.223,-0.443,0.009

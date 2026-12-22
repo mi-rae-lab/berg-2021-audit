@@ -1,0 +1,5 @@
+panel,start,end,n,scenario,per_score_error_pp,start_cutoff_pct,start_at_or_below,end_cutoff_pct,end_at_or_above,forced_overlap_n,min_gain_in_overlap_pp,excludes_reported_25pp,excludes_25pp_rounded_to_nearest
+AzBio +5 dB,8,12,10,nominal,0.0,9.0,5,36.0,6,1,27.0,True,True
+AzBio +5 dB,8,12,10,half_pp,0.5,9.0,5,36.0,6,1,26.0,True,True
+AzBio +5 dB,8,12,10,three_px,0.62241,9.0,5,36.0,6,1,25.75519,True,True
+AzBio +5 dB,8,12,10,one_pp,1.0,9.0,5,36.0,6,1,25.0,False,False

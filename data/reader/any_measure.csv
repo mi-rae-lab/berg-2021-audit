@@ -1,0 +1,3 @@
+start,end,n,any_gain_ge10pp,any_loss_ge10pp,gain_lower_1pp,gain_upper_1pp
+8,12,10,9,3,9,9
+10,12,10,8,3,8,9

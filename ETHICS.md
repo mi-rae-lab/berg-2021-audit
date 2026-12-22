@@ -5,3 +5,5 @@ The commission named a preliminary concern. That selection can bias what gets ch
 Only aggregate facts, derived values, mathematical examples, analysis code and audit evidence are included. No individual clinical profiles, linked outcomes, scans or source article files are distributed. No attempt was made to identify listeners across studies. No ethics approval for a new experiment is implied. Do not infer fraud, motives or a specific software mistake from a discrepancy. No new license is designated.
 
 A correction should name the source location, affected assumption and reproducible change. Preserve released evidence with a versioned correction. No submission to journals, authors, institutions, PubPeer or other archives was made.
+
+Figure rechecks used locally held publication material. Matching symbols within the same experiment served only to estimate aggregate moments, ranges and counts. No participant key, individual rating, score trajectory or per-contact measurement is published. The offline arithmetic retains only aggregate inputs. Reproducing a manual reading requires a fresh inspection of the article. No attempt was made to identify individuals.

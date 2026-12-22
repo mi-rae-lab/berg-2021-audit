@@ -1,0 +1,5 @@
+doi,page,panel,outcome,n,sum_y8,sum_y10,sum_y12,sum_sq_y8,sum_sq_y10,sum_sq_y12,dot_8_10,dot_8_12,dot_10_12,method,status
+10.1121/10.0004244,2757,2a,cnc,10,2054.5,1853,1395,472570.25,375173,214639,399277.5,303748.5,267986,visual markers and line tracing,graph estimate in native y pixels
+10.1121/10.0004244,2757,2b,quiet,10,1442,1170,796,292970,174486,79354,216917,143876,115702,visual markers and line tracing,graph estimate in native y pixels
+10.1121/10.0004244,2757,2c,noise,10,9001,8996,8515,8239979,8206114,7363421,8218763,7765997,7762667,visual markers and line tracing,graph estimate in native y pixels
+10.1121/10.0004244,2757,2d,vowels,10,8489,8243,8037,7365067,6894995,6590843,7118996,6947577,6726753,visual markers and line tracing,graph estimate in native y pixels

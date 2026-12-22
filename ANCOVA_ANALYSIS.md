@@ -67,3 +67,7 @@ Assume vowel means m are untransformed percentages, each SEM is sample SD divide
     RMS(SEM)² = (35+C) sum_c (m_c − mean(m))² / [36(4M−C)].
 
 At printed centers this requires 8.161 percentage points. Allowing ±0.5 point on each mean and ±0.005 on both F values gives [7.7796 to 8.5527](results/models_sem.csv), rounded outward here. The centered sum increases in the two highest means and decreases in the first over the box. At their minimizing endpoints the optimal second mean is 37.5. At their maximizing endpoints the second mean farthest from the other three's average is 36.5. This is a prospective diagnostic for figure or data inspection. It is not a reading of the figure. It does not transfer to RAU or z scales without the transformation details.
+
+## What graphical checks constrain
+
+The [scatter plots](results/scatter.csv) represent the all-contact level association. The [alternative distance checks](RECOGNITION_RECHECK.md) use that reference for estimated changes as a sensitivity scenario. These do not supply the within-listener distance column for the fitted model. For vowels the [four marginal errors](DIAGNOSTIC.md) can satisfy the corrected-model sum-of-squares decomposition with a subpixel change. This checks one necessary constraint, leaving the adjusted channel sums of squares, covariance and raw scoring unidentified.

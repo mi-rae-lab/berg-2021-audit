@@ -28,9 +28,32 @@ def controls(at):
         ('common ((4:ℕ)/35) ↔ (4:ℕ) = 4', 'common_integer (m := 4) (by norm_num)', '= 4', '= 3'),
         ('common (4/35) ↔ 1000/8751 ≤ (4:ℝ)/35 ∧ (4:ℝ)/35 ≤ 4200/36613',
          'common_iff (r := 4/35) (by norm_num)', '1000/', '1001/'),
-        ('Module.finrank ℝ (Submodule.span ℝ (Set.range blocked)) = 13', 'blocked_rank', '13', '5')]:
+        ('Module.finrank ℝ (Submodule.span ℝ (Set.range blocked)) = 13', 'blocked_rank', '13', '5'),
+        ('∀ e : ℝ, (∃ t, 67/20 ≤ t ∧ t ≤ 69/20 ∧ '
+         'barReading 10 (1925/2) (1107/2) 810 (1717/2) e t) ↔ 1753/400 ≤ e',
+         'noise_twelve_radius', '1753/400', '1752/400'),
+        ('∀ e : ℝ, (∃ t, 1 ≤ t ∧ t ≤ 10 ∧ '
+         'barReading 10 (1925/2) (1107/2) 929 956 e t) ↔ 209/20 ≤ e',
+         'noise_four_radius', '209/20', '210/20'),
+        ('∀ x : Listener → ℝ, 9 * traceSD x ^ 2 = (∑ i, x i ^ 2) - (∑ i, x i)^2/10',
+         'trace_variance', '9 *', '10 *'),
+        ('∀ (x y : Listener → ℝ) (k : ℝ), traceSD (fun i => k * (y i - x i)) ^ 2 = '
+         'k^2/9 * ((∑ i, x i^2) + (∑ i, y i^2) - 2*(∑ i, x i * y i) - ((∑ i, y i) - (∑ i, x i))^2/10)',
+         'fun x y k => (trace_gain_moments x y k).2', '- 2*', '+ 2*'),
+        ('∀ x y : Listener → ℝ, |traceSD x - traceSD y| ≤ traceSD (fun i => y i - x i) ∧ '
+         'traceSD (fun i => y i - x i) ≤ traceSD x + traceSD y',
+         'trace_sd_bounds', '≤ traceSD x +', '≥ traceSD x +'),
+        ('∀ (x y : Listener → ℝ) {b : ℝ}, 0 ≤ b → (∀ i, |y i - x i| ≤ b) → '
+         '|traceMean y - traceMean x| ≤ b ∧ |traceSD x - traceSD y| ≤ b * Real.sqrt (10/9)',
+         'trace_error_bounds', '10/9', '9/10'),
+        ('∀ (x y : Listener → ℝ) (L H : ℝ), 5 ≤ (Finset.univ.filter fun i => x i ≤ L).card → '
+         '6 ≤ (Finset.univ.filter fun i => H ≤ y i).card → ∃ i, H - L ≤ y i - x i',
+         'forced_gain', '6 ≤', '5 ≤'),
+        ('∀ x y : Listener → ℝ, 5 ≤ (Finset.univ.filter fun i => x i ≤ 19/2).card → '
+         '6 ≤ (Finset.univ.filter fun i => 71/2 ≤ y i).card → ∃ i, 26 ≤ y i - x i ∧ 51/2 < y i - x i',
+         'forced_gain_threshold', '51/2', '53/2')]:
         cases.append((body, body.replace(old, new), proof))
-    assert len(cases) == 50
+    assert len(cases) == 58
     for mode in (0, 1):
         code = ['import Berg', 'open Berg', 'set_option maxErrors 100']
         for case in cases:

@@ -1,5 +1,7 @@
 # Source-first review of Berg et al. (2021)
 
+> Historical v1.0.0 text pass. The subsequent [page check](PAGES.md) and [figure review](FIGURE_AUDIT.md) extend this record.
+
 **Finding.** All seven channel rows conflict with the ordinary single-effect partial eta-squared identity at the printed degrees of freedom. All seven distance rows can satisfy that identity and their displayed probability at once. This localizes a reporting problem. It does not establish which tests were performed. The channel rows also fit a four-degree-of-freedom joint test, which would ask a different question.
 
 ## Scope and source trail

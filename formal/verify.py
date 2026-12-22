@@ -76,6 +76,18 @@ def describe():
                 link = 'Section III, multivariate channel test and competing effect definitions'
             if path.stem in ('Identification','Three'):
                 link = 'Table II and section III, vowel p and shared integer df'
+            if path.stem=='Figures':
+                link = {
+                    'forced_gain': 'Figure 2c and IV.A, marginal counts for any matching of ten pairs',
+                    'forced_gain_threshold': 'Figure 2c and IV.A, conditional 12 vs 8 noise gain in percentage points (A145)',
+                    'bar_reading_iff': 'Figures 2 and 3, linear calibration of tick and cap positions',
+                    'noise_twelve_radius': 'Figure 3c and III.C, rating bin at nominal twelve (A077)',
+                    'noise_four_radius': 'Figure 3c, II.B and III.C, scale floor at four (A074)',
+                    'trace_variance': 'Figure 2, ten complete matched traces and sample variance',
+                    'trace_gain_moments': 'Figure 2, gain moments from matched vertical coordinates',
+                    'trace_sd_bounds': 'Figures 2 and 3, paired uncertainty from marginal dispersions',
+                    'trace_error_bounds': 'Figure 2, entrywise reading error with pairing fixed',
+                }[m[1]]
             if path.stem=='Design':
                 link = 'Sections II and III, repeated maps and conditional error df'
                 if m[1] in ('heterogeneity','separate_equivalence','paired_variance','scatter_psd'):
