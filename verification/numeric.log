@@ -1,0 +1,76 @@
+Running scripts/reviewer_A.py
+A001 central multivariate p 0.0004992540
+A002 cnc 3 central eta 0.5494916 p 3.1784814e-06 compatible False
+A002 cnc 4 central eta 0.6192341 p 5.42928156e-07 compatible True
+A003 cnc 1 central eta 0.0437158 p 0.214260735 compatible True
+A014 pearson12 cnc p in (0.20897490, 0.22082111) compatible True
+A015 pearson_gain cnc p in (0.18640863, 0.19750396) compatible True
+A016 cnc_sq 3 central eta 0.4411624 p 0.0001250533 compatible False
+A016 cnc_sq 4 central eta 0.5128062 p 3.41707277e-05 compatible True
+A017 cnc_sq 1 central eta 0.0355470 p 0.263765706 compatible True
+A028 pearson12 cnc_sq p in (0.68939766, 0.71001097) compatible True
+A029 pearson_gain cnc_sq p in (0.55083137, 0.56993765) compatible True
+A030 quiet 3 central eta 0.5154368 p 1.1053009e-05 compatible False
+A030 quiet 4 central eta 0.5864839 p 2.18921785e-06 compatible True
+A031 quiet 1 central eta 0.0885417 p 0.0736757468 compatible True
+A042 pearson12 quiet p in (0.24563565, 0.25860096) compatible True
+A043 pearson_gain quiet p in (0.58929083, 0.60888083) compatible True
+A044 quiet_sq 3 central eta 0.5554991 p 2.52541803e-06 compatible False
+A044 quiet_sq 4 central eta 0.6249464 p 4.20254401e-07 compatible True
+A045 quiet_sq 1 central eta 0.0774908 p 0.09525406 compatible True
+A056 pearson12 quiet_sq p in (0.45933448, 0.47706602) compatible True
+A057 pearson_gain quiet_sq p in (0.53198176, 0.55083137) compatible True
+A058 noise 3 central eta 0.4524406 p 8.85154816e-05 compatible False
+A058 noise 4 central eta 0.5241979 p 2.30371904e-05 compatible True
+A059 noise 1 central eta 0.3549576 p 0.000100051683 compatible True
+A070 pearson12 noise p in (0.02278514, 0.02568729) compatible True
+A071 pearson_gain noise p in (0.75173810, 0.77282810) compatible True
+A072 noise_sq 3 central eta 0.4103774 p 0.000309561769 compatible False
+A072 noise_sq 4 central eta 0.4813278 p 9.65666297e-05 compatible True
+A073 noise_sq 1 central eta 0.2753623 p 0.000855233451 compatible True
+A084 pearson12 noise_sq p in (0.05844542, 0.06386098) compatible True
+A085 pearson_gain noise_sq p in (0.73079506, 0.75173810) compatible True
+A086 vowels 3 central eta 0.2586316 p 0.0139803652 compatible False
+A086 vowels 4 central eta 0.3174727 p 0.00819831014 compatible True
+A087 vowels 1 central eta 0.2232579 p 0.00314757347 compatible True
+A098 pearson12 vowels p in (0.02011707, 0.02278514) compatible True
+A099 pearson_gain vowels p in (0.60888083, 0.62869728) compatible True
+Source A checks passed.
+exit 0
+Running scripts/audit.py
+Two passes agree on joint tuple and seven sets of two tests, four means, six decision slots and two correlations.
+Common ratio 1000/8751 4200/36613 numerator at 35 3.999542909381785 4.01496736131975 Chernoff cap 0.007144778915195948
+compatibility 42
+tails 66
+critical 21
+pearson 14
+earlier 24
+Every fixed-input ball lies strictly inside its 1e-32 bracket. Angle quadrature agrees.
+exit 0
+Running scripts/sensitivity.py
+changes 21
+margin 126
+power 24
+bounds 8
+reference 77
+exit 0
+Running scripts/models.py
+models_wilks 2 rows verified
+models_omnibus 14 rows verified
+models_pairs 84 rows verified
+models_orthogonal 7 rows verified
+models_residual 4 rows verified
+models_correlations 14 rows verified
+models_sem 3 rows verified
+Two abstract GLMs match the selected bins after relabeling. Opposite vowel channel decisions.
+exit 0
+Running scripts/model_search.py
+I Wald tests, generalized eigenvalues, 7 channel and 42 adjusted tails agree.
+II Wald tests, generalized eigenvalues, 7 channel and 42 adjusted tails agree.
+exit 0
+Running scripts/figures.py
+Two passes agree on joint tuple and seven sets of two tests, four means, six decision slots and two correlations.
+exit 0
+72 declared roots match the registry. Both logs cover all six export checks and 50 negative controls each.
+Seven F, eta and p specifications cross-linked. Recomputed all squared survival certificates exactly.
+exit 0

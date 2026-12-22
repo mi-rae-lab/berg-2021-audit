@@ -1,0 +1,15 @@
+Two passes agree on joint tuple and seven sets of two tests, four means, six decision slots and two correlations.
+F 15 changes rejected by the cross-extraction comparison
+p 49 changes rejected by the cross-extraction comparison
+df1 15 changes rejected by the cross-extraction comparison
+df2 15 changes rejected by the cross-extraction comparison
+eta_p2 15 changes rejected by the cross-extraction comparison
+value 28 changes rejected by the cross-extraction comparison
+r 14 changes rejected by the cross-extraction comparison
+orthogonal covariate rejected, exit 1
+residual covariance rejected, exit 1
+boundary witness rejected, exit 1
+rounding width rejected, exit 1
+result CSV rejected, exit 1
+Graph input rejected before drawing, exit 1
+SVG byte change and digest substitution both rejected, exit 1

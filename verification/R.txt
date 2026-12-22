@@ -1,0 +1,4 @@
+R version 4.5.2 (2025-10-31) 
+66 tails, maximum absolute difference 2.220446e-16 
+21 critical values, maximum absolute difference 6.217249e-15 
+24 power targets, maximum absolute difference 8.374412e-13 

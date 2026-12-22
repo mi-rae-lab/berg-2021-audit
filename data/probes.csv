@@ -1,0 +1,14 @@
+service,URL,metadata_download,metadata_inspected,finding,response_sha256
+dryad,https://datadryad.org/api/v2/search?q=10.1121%2F10.0004244,success,yes,zero results for this query,d2fc35b735807457091fd5d1b4a1403ed1cce2904ff0423fd6393c1dd41386e4
+figshare,https://api.figshare.com/v2/articles?resource_doi=10.1121%2F10.0004244,success,yes,zero results for this query,4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+osf,https://api.osf.io/v2/nodes/?filter%5Btitle%5D=Speech%20recognition%20as%20a%20function%20of%20the%20number%20of%20channels%20for%20an%20array,success,yes,zero results for this query,337a5845bf62ccbe2bee6d47834c9d6317bc033ab935af60bc66d75c688ef71a
+zen,https://zenodo.org/api/records?q=%2210.1121%2F10.0004244%22&size=3,success,yes,zero results for this query,ac50e328f27e396071a0fc9a3292fabc156cfd71b847135d58d6294d3069d380
+datacite,https://api.datacite.org/dois?query=%2210.1121/10.0004244%22,success,yes,zero results for this query,102ce2e0cd2ca6cae537ab79e5a9994e2bb72a2f9e2d2f6e65aa43429f396162
+ghsearch,https://api.github.com/search/repositories?q=10.1121%2F10.0004244,success,yes,zero results for this query,4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f
+ct,https://clinicaltrials.gov/api/v2/studies?query.term=10.1121%2F10.0004244,success,yes,zero results for this query,e5660ca1fb1bc482c0112c159084af7c325461ac1624b4de41dd67edef2981b9
+epdata,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/33940865/databaseLinks?format=json,success,yes,No linked datasets identified,43d0273f361714d74b3d44556692352141cf70884be9cafd3b777db4afe13320
+ep,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33940865&format=json&resultType=core,success,yes,"hasPDF Y, hasSuppl N, hasData N",84a9e1db65a1b947d8875f0d3c021d5778b4801c256b1feb458298c31a3adb12
+refs,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/33940865/references?pageSize=100&format=json,success,yes,38 reference records,401cd51e584a649fa2d1f888ddbddd1eec5c5e12fdfd339ecbdb7d7c72c299b4
+cites,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/33940865/citations?pageSize=100&format=json,success,yes,14 citing records,3babb66591afd85976d5f88f8f6fa782c1298d8675914973935c45ab068b37a2
+cr4,https://api.crossref.org/works/10.1121/10.0004244,success,yes,"38 references, no correction relation seen",42903f0389baa84b28bf312d5cb0de3a0bbeecb94622f9231cd1facb7745993d
+openalex,https://api.openalex.org/works/https://doi.org/10.1121/10.0004244,success,yes,PMCID and PDF URL located,c77959ec8ea1bb742e72a8acb83ba960700837e98c75aff1da5349872bfb873b

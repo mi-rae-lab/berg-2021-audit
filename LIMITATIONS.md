@@ -1,0 +1,8 @@
+# Where this audit stops
+
+- The accessible [evidence](DATA.md) was indexed text and bibliographic metadata. Missing page-level inspection, images, unobtained supplements and unobserved rounding conventions may affect interpretation. No PDF or participant data are bundled. A search failure cannot establish nonexistence.
+- The opportunity sample, enrollment threshold, array selection, acute listening, previous map familiarity, variable active count and task differences restrict generalization. Testing seven outcomes on ten people provides limited information for estimating correlated responses or interactions.
+- Calibration depends on covariances, transformations, denominator choices, errors, family definitions, coding, exclusions and the distributional model. The arithmetic of the printed rows can be checked more strongly than the validity of the analysis. No proof recovers a missing F, slope or covariance.
+- The constructed moments permit continuous outcomes and selected correlation definitions. They omit the full response grid, clinical profiles, all original mean and SEM constraints, individual changes, complete z normalization and CT geometry. No physical realization or original-data reproduction is asserted.
+- Formal proof and numeric certificates cover the statements in the [index](PROOF_STATUS.md). Probability model selection, the chi-square derivation, source fidelity and ethical judgments remain outside the Lean kernel. Both builds share dependencies. AI cross-review has correlated failure modes.
+- No single equivalence margin transfers automatically to this design. No action on a specific implant, long-term adaptation or individual neural limit follows.

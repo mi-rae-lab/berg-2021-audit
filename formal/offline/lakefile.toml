@@ -1,0 +1,11 @@
+name = "berg_audit"
+version = "1.0.0"
+defaultTargets = ["Berg"]
+fixedToolchain = true
+
+[[require]]
+name = "mathlib"
+path = ".lean-local/mathlib4-4.37.1"
+
+[[lean_lib]]
+name = "Berg"

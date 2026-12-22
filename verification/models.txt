@@ -1,0 +1,8 @@
+models_wilks 2 rows verified
+models_omnibus 14 rows verified
+models_pairs 84 rows verified
+models_orthogonal 7 rows verified
+models_residual 4 rows verified
+models_correlations 14 rows verified
+models_sem 3 rows verified
+Two abstract GLMs match the selected bins after relabeling. Opposite vowel channel decisions.

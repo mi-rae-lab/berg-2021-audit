@@ -1,0 +1,9 @@
+.lake/
+.lean-local/
+.venv/
+__pycache__/
+*.pyc
+*.olean*
+*.ilean*
+*.pdf
+*.ndjson

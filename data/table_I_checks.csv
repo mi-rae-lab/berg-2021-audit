@@ -1,0 +1,8 @@
+doi,section,table,column,unit,n,reported_mean,average_of_displayed_entries,minimum,maximum,method,status
+10.1121/10.0004244,II.A,I,stimulation rate,pps,10,NA,1303.7,1093,1600,indexed text arithmetic,derived
+10.1121/10.0004244,II.A,I,experience,months,10,44.3,44.3,7,80,indexed text arithmetic,exact
+10.1121/10.0004244,II.A,I,clinical active contacts,count,10,NA,11.5,11,12,indexed text arithmetic,derived
+10.1121/10.0004244,II.A,I,all-contact distance,mm,10,1.23,1.231,1.04,1.37,indexed text arithmetic,rounding compatible
+10.1121/10.0004244,II.A,I,insertion angle,degrees,10,516,516.5,394,701,indexed text arithmetic,tie or rounded inputs
+10.1121/10.0004244,II.A,I,age,years,10,58.6,58.6,35,75,indexed text arithmetic,exact
+10.1121/10.0004244,II.A,I,clinical noise score,percent correct,10,40,39.9,20,65,indexed text arithmetic,rounding compatible

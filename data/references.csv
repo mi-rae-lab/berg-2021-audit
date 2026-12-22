@@ -1,0 +1,39 @@
+Crossref_order,DOI,year,title,closest_PubMed_ID,title_similarity
+1,10.1002/cne.23594,2014,Variations in microanatomy of the human cochlea,24668424,1.0
+2,10.3389/fnins.2019.00999,2019,Musical sound quality as a function of the number of channels in modern cochlear implant recipients,31607846,1.0
+3,10.1121/1.5092350,2019,Speech recognition as a function of the number of channels in perimodiolar electrode recipients,31067952,1.0
+4,10.1121/10.0001316,2020,Speech recognition with cochlear implants as a function of the number of channels: Effects of electrode placement,32486813,1.0
+5,10.1177/2331216516653389,2016,Reducing channel interaction through cochlear implant programming may improve speech perception: Current focusing and channel deactivation,27317668,1.0
+6,,2016,An examination of sources of variability across the consonant-nucleus-consonant test in cochlear implant listeners,27194155,1.0
+7,10.1097/MAO.0000000000002204,2019,Further evidence of the relationship between cochlear implant electrode positioning and hearing outcomes,31083083,1.0
+8,10.1121/1.422777,1998,Forward masked excitation patterns in multielectrode electrical stimulation,9604350,1.0
+9,10.1016/j.heares.2008.11.004,2009,"Practical model description of peripheral neural excitation in cochlear implant recipients: 2. Spread of the effective stimulation field (ESF), from ECAP and FEA",19063955,1.0
+10,10.1121/1.5016044,2017,Re-examining the relationship between number of cochlear implant channels and maximal speech intelligibility,29289062,1.0
+11,10.1097/MAO.0000000000000896,2016,Relationship between electrode-to-modiolus distance and current levels for adults with cochlear implants,26649603,1.0
+12,10.1044/jslhr.4005.1201,1997,Speech recognition as a function of the number of electrodes used in the SPEAK cochlear implant speech processor,9328890,1.0
+13,10.1121/1.1381538,2001,Speech recognition in noise as a function of the number of spectral channels: Comparison of acoustic hearing and cochlear implants,11519582,1.0
+14,10.1097/00003446-199908000-00005,1999,Effects of electrode location and spacing on phoneme recognition with the Nucleus-22 cochlear implant,10466568,1.0
+15,10.1097/00003446-200212000-00005,2002,Speech understanding in noise with a MED-EL COMBI 40+ cochlear implant using reduced channel sets,12476091,1.0
+16,10.1159/000113510,2008,Speech recognition materials and ceiling effects: Considerations for cochlear implant programs,18212519,1.0
+17,10.3109/14992027.2013.851800,2014,Clinical assessment of spectral modulation detection for adult cochlear implant recipients: A non-language based measure of performance outcomes,24456178,1.0
+18,10.1121/1.2831738,2008,Effects of upper-frequency boundary and spectral warping on speech intelligibility in electrical stimulation,18397034,1.0
+19,10.1097/MAO.0000000000001862,2018,Hearing preservation outcomes after cochlear implantation depending on the angle of insertion: Indication for electric or electrode-acoustic stimulation,29912820,0.981
+20,10.1097/AUD.0b013e3182741aa7,2013,Factors affecting open-set word recognition in adults with cochlear implants,23348845,1.0
+21,10.1121/1.4768881,2013,Relationship between channel interaction and spectral-ripple discrimination in cochlear implant users,23297914,1.0
+22,10.1177/0194599820904941,2020,Effect of scala tympani height on insertion depth of straight cochlear implant electrodes,32093543,1.0
+23,10.1121/1.3583503,2011,"Spatial tuning curves from apical, middle, and basal electrodes in cochlear implant users",21682414,1.0
+24,10.1159/000365273,2014,Clinical evaluation of an image-guided cochlear implant programming strategy,25402603,1.0
+25,10.1007/978-3-642-33418-4_52,2012,Statistical shape model segmentation and frequency mapping of cochlear implant stimulation targets in CT,23286076,1.0
+26,10.1002/lary.26467,2017,Insertion depth impacts speech perception and hearing preservation for lateral wall electrodes,28304096,1.0
+27,10.1002/lio2.42,2016,The importance of electrode location in cochlear implantation,28894813,1.0
+28,10.1097/00003446-200202001-00004,2002,"Threshold, comfortable level and impedance changes as a function of electrode-modiolar distance",11883764,1.0
+29,10.1080/14670100.2017.1359457,2017,Effects of electrode deactivation on speech recognition in multichannel cochlear implant recipients,28793847,1.0
+30,10.1159/000315115,2011,"Effect of stimulation rate on cochlear implant users' phoneme, word and sentence recognition in quiet and in noise",20639631,1.0
+31,,1994,Evaluation of a new spectral peak coding strategy for the Nucleus 22 Channel Cochlear Implant System,8572106,1.0
+32,10.1097/00003446-200206000-00005,2002,"Speech recognition with the Nucleus 24 SPEAK, ACE, and CIS speech coding strategies in newly implanted adults",12072613,1.0
+33,,1985,A ‘rationalized’ arcsine transform,4046587,1.0
+34,10.1002/lary.24728,2014,Impact of electrode design and surgical approach on scalar location and cochlear implant outcomes,24764083,1.0
+35,10.1682/JRRD.2007.10.0173,2008,Cochlear implants: Current designs and future possibilities,18816422,1.0
+36,10.1038/352236a0,1991,Better speech recognition with cochlear implants,1857418,1.0
+37,10.1121/1.4895702,2014,"Relationship among the physiologic channel interactions, spectral-ripple discrimination, and vowel identification in cochlear implant users",25373971,1.0
+38,10.1121/1.4977235,2017,Deactivating stimulation sites based on low-rate thresholds improves spectral ripple and speech reception thresholds in cochlear implant users,28372106,1.0

@@ -1,0 +1,488 @@
+$ lean --version
+exit 0
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+
+$ lake --version
+exit 0
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+
+$ lake build Berg
+exit 0
+✔ [5795/5811] Built Berg.Effect (1.4s)
+✔ [5797/5811] Built Berg.Design (1.0s)
+✔ [5799/5811] Built Berg.Tail (1.3s)
+✔ [5801/5811] Built Berg.Identification (1.4s)
+✔ [5803/5811] Built Berg.Three (1.5s)
+✔ [5805/5811] Built Berg.Wilks (1.6s)
+✔ [5807/5811] Built Berg.Law (1.2s)
+✔ [5809/5811] Built Berg (1.2s)
+Build completed successfully (5811 jobs).
+
+$ lake env leanchecker --verbose Berg
+exit 0
+replaying Berg
+replaying Berg.Wilks
+replaying Berg.Three
+replaying Berg.Identification
+replaying Berg.Tail
+replaying Berg.Law
+replaying Berg.Design
+replaying Berg.Effect
+
+$ lake env lean -DwarningAsError=true Berg/Design.lean
+exit 0
+
+$ lake env lean -DwarningAsError=true Berg/Effect.lean
+exit 0
+
+$ lake env lean -DwarningAsError=true Berg/Identification.lean
+exit 0
+
+$ lake env lean -DwarningAsError=true Berg/Law.lean
+exit 0
+
+$ lake env lean -DwarningAsError=true Berg/Tail.lean
+exit 0
+
+$ lake env lean -DwarningAsError=true Berg/Three.lean
+exit 0
+
+$ lake env lean -DwarningAsError=true Berg/Wilks.lean
+exit 0
+
+$ lake env lean -DwarningAsError=true Berg.lean
+exit 0
+
+$ lake env lean -DwarningAsError=true Inventory.lean
+exit 0
+
+$ lake env lean Baseline.lean
+exit 0
+
+$ lake env lean Mutants.lean
+exit 1
+Mutants.lean:4:70: error: Type mismatch
+  cnc_decision
+has type
+  ¬row 1423 62 (3 / 35) ∧ Berg.interior 1423 62 (1423 / 100) (4 / 35)
+but is expected to have type
+  ¬row 1423 62 (4 / 35) ∧ Berg.interior 1423 62 (1423 / 100) (4 / 35)
+Mutants.lean:5:70: error: Type mismatch
+  cnc_decision
+has type
+  ¬row 1423 62 (3 / 35) ∧ Berg.interior 1423 62 (1423 / 100) (4 / 35)
+but is expected to have type
+  ¬row 1423 62 (3 / 35) ∧ Berg.interior 1423 62 (1423 / 100) (3 / 35)
+Mutants.lean:6:70: error: Type mismatch
+  cnc_decision
+has type
+  ¬row 1423 62 (3 / 35) ∧ Berg.interior 1423 62 (1423 / 100) (4 / 35)
+but is expected to have type
+  ¬row 1423 62 (3 / 35) ∧ Berg.interior 1424 62 (1423 / 100) (4 / 35)
+Mutants.lean:7:70: error: Type mismatch
+  cnc_decision
+has type
+  ¬row 1423 62 (3 / 35) ∧ Berg.interior 1423 62 (1423 / 100) (4 / 35)
+but is expected to have type
+  ¬row 1423 63 (3 / 35) ∧ Berg.interior 1423 63 (1423 / 100) (4 / 35)
+Mutants.lean:8:67: error: Type mismatch
+  cnc_sq_decision
+has type
+  ¬row 921 51 (3 / 35) ∧ Berg.interior 921 51 (921 / 100) (4 / 35)
+but is expected to have type
+  ¬row 921 51 (4 / 35) ∧ Berg.interior 921 51 (921 / 100) (4 / 35)
+Mutants.lean:9:67: error: Type mismatch
+  cnc_sq_decision
+has type
+  ¬row 921 51 (3 / 35) ∧ Berg.interior 921 51 (921 / 100) (4 / 35)
+but is expected to have type
+  ¬row 921 51 (3 / 35) ∧ Berg.interior 921 51 (921 / 100) (3 / 35)
+Mutants.lean:10:67: error: Type mismatch
+  cnc_sq_decision
+has type
+  ¬row 921 51 (3 / 35) ∧ Berg.interior 921 51 (921 / 100) (4 / 35)
+but is expected to have type
+  ¬row 921 51 (3 / 35) ∧ Berg.interior 922 51 (921 / 100) (4 / 35)
+Mutants.lean:11:67: error: Type mismatch
+  cnc_sq_decision
+has type
+  ¬row 921 51 (3 / 35) ∧ Berg.interior 921 51 (921 / 100) (4 / 35)
+but is expected to have type
+  ¬row 921 52 (3 / 35) ∧ Berg.interior 921 52 (921 / 100) (4 / 35)
+Mutants.lean:12:70: error: Type mismatch
+  quiet_decision
+has type
+  ¬row 1241 59 (3 / 35) ∧ Berg.interior 1241 59 (1241 / 100) (4 / 35)
+but is expected to have type
+  ¬row 1241 59 (4 / 35) ∧ Berg.interior 1241 59 (1241 / 100) (4 / 35)
+Mutants.lean:13:70: error: Type mismatch
+  quiet_decision
+has type
+  ¬row 1241 59 (3 / 35) ∧ Berg.interior 1241 59 (1241 / 100) (4 / 35)
+but is expected to have type
+  ¬row 1241 59 (3 / 35) ∧ Berg.interior 1241 59 (1241 / 100) (3 / 35)
+Mutants.lean:14:70: error: Type mismatch
+  quiet_decision
+has type
+  ¬row 1241 59 (3 / 35) ∧ Berg.interior 1241 59 (1241 / 100) (4 / 35)
+but is expected to have type
+  ¬row 1241 59 (3 / 35) ∧ Berg.interior 1242 59 (1241 / 100) (4 / 35)
+Mutants.lean:15:70: error: Type mismatch
+  quiet_decision
+has type
+  ¬row 1241 59 (3 / 35) ∧ Berg.interior 1241 59 (1241 / 100) (4 / 35)
+but is expected to have type
+  ¬row 1241 60 (3 / 35) ∧ Berg.interior 1241 60 (1241 / 100) (4 / 35)
+Mutants.lean:16:72: error: Type mismatch
+  quiet_sq_decision
+has type
+  ¬row 1458 63 (3 / 35) ∧ Berg.interior 1458 63 (14584 / 1000) (4 / 35)
+but is expected to have type
+  ¬row 1458 63 (4 / 35) ∧ Berg.interior 1458 63 (14584 / 1000) (4 / 35)
+Mutants.lean:17:72: error: Type mismatch
+  quiet_sq_decision
+has type
+  ¬row 1458 63 (3 / 35) ∧ Berg.interior 1458 63 (14584 / 1000) (4 / 35)
+but is expected to have type
+  ¬row 1458 63 (3 / 35) ∧ Berg.interior 1458 63 (14584 / 1000) (3 / 35)
+Mutants.lean:18:72: error: Type mismatch
+  quiet_sq_decision
+has type
+  ¬row 1458 63 (3 / 35) ∧ Berg.interior 1458 63 (14584 / 1000) (4 / 35)
+but is expected to have type
+  ¬row 1458 63 (3 / 35) ∧ Berg.interior 1459 63 (14584 / 1000) (4 / 35)
+Mutants.lean:19:72: error: Type mismatch
+  quiet_sq_decision
+has type
+  ¬row 1458 63 (3 / 35) ∧ Berg.interior 1458 63 (14584 / 1000) (4 / 35)
+but is expected to have type
+  ¬row 1458 64 (3 / 35) ∧ Berg.interior 1458 64 (14584 / 1000) (4 / 35)
+Mutants.lean:20:67: error: Type mismatch
+  noise_decision
+has type
+  ¬row 964 52 (3 / 35) ∧ Berg.interior 964 52 (964 / 100) (4 / 35)
+but is expected to have type
+  ¬row 964 52 (4 / 35) ∧ Berg.interior 964 52 (964 / 100) (4 / 35)
+Mutants.lean:21:67: error: Type mismatch
+  noise_decision
+has type
+  ¬row 964 52 (3 / 35) ∧ Berg.interior 964 52 (964 / 100) (4 / 35)
+but is expected to have type
+  ¬row 964 52 (3 / 35) ∧ Berg.interior 964 52 (964 / 100) (3 / 35)
+Mutants.lean:22:67: error: Type mismatch
+  noise_decision
+has type
+  ¬row 964 52 (3 / 35) ∧ Berg.interior 964 52 (964 / 100) (4 / 35)
+but is expected to have type
+  ¬row 964 52 (3 / 35) ∧ Berg.interior 965 52 (964 / 100) (4 / 35)
+Mutants.lean:23:67: error: Type mismatch
+  noise_decision
+has type
+  ¬row 964 52 (3 / 35) ∧ Berg.interior 964 52 (964 / 100) (4 / 35)
+but is expected to have type
+  ¬row 964 53 (3 / 35) ∧ Berg.interior 964 53 (964 / 100) (4 / 35)
+Mutants.lean:24:67: error: Type mismatch
+  noise_sq_decision
+has type
+  ¬row 812 48 (3 / 35) ∧ Berg.interior 812 48 (812 / 100) (4 / 35)
+but is expected to have type
+  ¬row 812 48 (4 / 35) ∧ Berg.interior 812 48 (812 / 100) (4 / 35)
+Mutants.lean:25:67: error: Type mismatch
+  noise_sq_decision
+has type
+  ¬row 812 48 (3 / 35) ∧ Berg.interior 812 48 (812 / 100) (4 / 35)
+but is expected to have type
+  ¬row 812 48 (3 / 35) ∧ Berg.interior 812 48 (812 / 100) (3 / 35)
+Mutants.lean:26:67: error: Type mismatch
+  noise_sq_decision
+has type
+  ¬row 812 48 (3 / 35) ∧ Berg.interior 812 48 (812 / 100) (4 / 35)
+but is expected to have type
+  ¬row 812 48 (3 / 35) ∧ Berg.interior 813 48 (812 / 100) (4 / 35)
+Mutants.lean:27:67: error: Type mismatch
+  noise_sq_decision
+has type
+  ¬row 812 48 (3 / 35) ∧ Berg.interior 812 48 (812 / 100) (4 / 35)
+but is expected to have type
+  ¬row 812 49 (3 / 35) ∧ Berg.interior 812 49 (812 / 100) (4 / 35)
+Mutants.lean:28:67: error: Type mismatch
+  vowels_decision
+has type
+  ¬row 407 32 (3 / 35) ∧ Berg.interior 407 32 (407 / 100) (4 / 35)
+but is expected to have type
+  ¬row 407 32 (4 / 35) ∧ Berg.interior 407 32 (407 / 100) (4 / 35)
+Mutants.lean:29:67: error: Type mismatch
+  vowels_decision
+has type
+  ¬row 407 32 (3 / 35) ∧ Berg.interior 407 32 (407 / 100) (4 / 35)
+but is expected to have type
+  ¬row 407 32 (3 / 35) ∧ Berg.interior 407 32 (407 / 100) (3 / 35)
+Mutants.lean:30:67: error: Type mismatch
+  vowels_decision
+has type
+  ¬row 407 32 (3 / 35) ∧ Berg.interior 407 32 (407 / 100) (4 / 35)
+but is expected to have type
+  ¬row 407 32 (3 / 35) ∧ Berg.interior 408 32 (407 / 100) (4 / 35)
+Mutants.lean:31:67: error: Type mismatch
+  vowels_decision
+has type
+  ¬row 407 32 (3 / 35) ∧ Berg.interior 407 32 (407 / 100) (4 / 35)
+but is expected to have type
+  ¬row 407 33 (3 / 35) ∧ Berg.interior 407 33 (407 / 100) (4 / 35)
+Mutants.lean:32:232: error: Type mismatch
+  jointCnc
+has type
+  Berg.interior 1423 62 (1423 / 100) (4 / 35) ∧
+    542928156175779151 / 1000000000000000000000000 < sf35 (1423 / 100) ∧
+      sf35 (1423 / 100) < 542928156175779152 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1423 / 100) ∧ sf35 (1423 / 100) < 1 / 1000
+but is expected to have type
+  Berg.interior 1423 62 (1423 / 100) (4 / 35) ∧
+    542928156175779151 / 1000000000000000000000000 > sf35 (1423 / 100) ∧
+      sf35 (1423 / 100) < 542928156175779152 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1423 / 100) ∧ sf35 (1423 / 100) < 1 / 1000
+Mutants.lean:33:227: error: Type mismatch
+  jointCnc
+has type
+  Berg.interior 1423 62 (1423 / 100) (4 / 35) ∧
+    542928156175779151 / 1000000000000000000000000 < sf35 (1423 / 100) ∧
+      sf35 (1423 / 100) < 542928156175779152 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1423 / 100) ∧ sf35 (1423 / 100) < 1 / 1000
+but is expected to have type
+  Berg.interior 1423 62 (1423 / 100) (4 / 35) ∧
+    542928156175779151 / 1000000000000000000000000 < sf35 (1423 / 100) ∧
+      sf35 (1423 / 100) < 542928156175779152 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1423 / 100) ∧ sf35 (1423 / 100) < 0
+Mutants.lean:34:230: error: Type mismatch
+  jointCncSQ
+has type
+  Berg.interior 921 51 (921 / 100) (4 / 35) ∧
+    34170727714631505778 / 1000000000000000000000000 < sf35 (921 / 100) ∧
+      sf35 (921 / 100) < 34170727714631505779 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (921 / 100) ∧ sf35 (921 / 100) < 1 / 1000
+but is expected to have type
+  Berg.interior 921 51 (921 / 100) (4 / 35) ∧
+    34170727714631505778 / 1000000000000000000000000 > sf35 (921 / 100) ∧
+      sf35 (921 / 100) < 34170727714631505779 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (921 / 100) ∧ sf35 (921 / 100) < 1 / 1000
+Mutants.lean:35:225: error: Type mismatch
+  jointCncSQ
+has type
+  Berg.interior 921 51 (921 / 100) (4 / 35) ∧
+    34170727714631505778 / 1000000000000000000000000 < sf35 (921 / 100) ∧
+      sf35 (921 / 100) < 34170727714631505779 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (921 / 100) ∧ sf35 (921 / 100) < 1 / 1000
+but is expected to have type
+  Berg.interior 921 51 (921 / 100) (4 / 35) ∧
+    34170727714631505778 / 1000000000000000000000000 < sf35 (921 / 100) ∧
+      sf35 (921 / 100) < 34170727714631505779 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (921 / 100) ∧ sf35 (921 / 100) < 0
+Mutants.lean:36:234: error: Type mismatch
+  jointQuiet
+has type
+  Berg.interior 1241 59 (1241 / 100) (4 / 35) ∧
+    2189217846069739182 / 1000000000000000000000000 < sf35 (1241 / 100) ∧
+      sf35 (1241 / 100) < 2189217846069739183 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1241 / 100) ∧ sf35 (1241 / 100) < 1 / 1000
+but is expected to have type
+  Berg.interior 1241 59 (1241 / 100) (4 / 35) ∧
+    2189217846069739182 / 1000000000000000000000000 > sf35 (1241 / 100) ∧
+      sf35 (1241 / 100) < 2189217846069739183 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1241 / 100) ∧ sf35 (1241 / 100) < 1 / 1000
+Mutants.lean:37:229: error: Type mismatch
+  jointQuiet
+has type
+  Berg.interior 1241 59 (1241 / 100) (4 / 35) ∧
+    2189217846069739182 / 1000000000000000000000000 < sf35 (1241 / 100) ∧
+      sf35 (1241 / 100) < 2189217846069739183 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1241 / 100) ∧ sf35 (1241 / 100) < 1 / 1000
+but is expected to have type
+  Berg.interior 1241 59 (1241 / 100) (4 / 35) ∧
+    2189217846069739182 / 1000000000000000000000000 < sf35 (1241 / 100) ∧
+      sf35 (1241 / 100) < 2189217846069739183 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1241 / 100) ∧ sf35 (1241 / 100) < 0
+Mutants.lean:38:232: error: Type mismatch
+  jointQuietSQ
+has type
+  Berg.interior 1458 63 (1823 / 125) (4 / 35) ∧
+    419034949620209114 / 1000000000000000000000000 < sf35 (1823 / 125) ∧
+      sf35 (1823 / 125) < 419034949620209115 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1823 / 125) ∧ sf35 (1823 / 125) < 1 / 1000
+but is expected to have type
+  Berg.interior 1458 63 (1823 / 125) (4 / 35) ∧
+    419034949620209114 / 1000000000000000000000000 > sf35 (1823 / 125) ∧
+      sf35 (1823 / 125) < 419034949620209115 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1823 / 125) ∧ sf35 (1823 / 125) < 1 / 1000
+Mutants.lean:39:227: error: Type mismatch
+  jointQuietSQ
+has type
+  Berg.interior 1458 63 (1823 / 125) (4 / 35) ∧
+    419034949620209114 / 1000000000000000000000000 < sf35 (1823 / 125) ∧
+      sf35 (1823 / 125) < 419034949620209115 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1823 / 125) ∧ sf35 (1823 / 125) < 1 / 1000
+but is expected to have type
+  Berg.interior 1458 63 (1823 / 125) (4 / 35) ∧
+    419034949620209114 / 1000000000000000000000000 < sf35 (1823 / 125) ∧
+      sf35 (1823 / 125) < 419034949620209115 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (1823 / 125) ∧ sf35 (1823 / 125) < 0
+Mutants.lean:40:225: error: Type mismatch
+  jointNoise
+has type
+  Berg.interior 964 52 (241 / 25) (4 / 35) ∧
+    23037190413375099309 / 1000000000000000000000000 < sf35 (241 / 25) ∧
+      sf35 (241 / 25) < 23037190413375099310 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (241 / 25) ∧ sf35 (241 / 25) < 1 / 1000
+but is expected to have type
+  Berg.interior 964 52 (241 / 25) (4 / 35) ∧
+    23037190413375099309 / 1000000000000000000000000 > sf35 (241 / 25) ∧
+      sf35 (241 / 25) < 23037190413375099310 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (241 / 25) ∧ sf35 (241 / 25) < 1 / 1000
+Mutants.lean:41:220: error: Type mismatch
+  jointNoise
+has type
+  Berg.interior 964 52 (241 / 25) (4 / 35) ∧
+    23037190413375099309 / 1000000000000000000000000 < sf35 (241 / 25) ∧
+      sf35 (241 / 25) < 23037190413375099310 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (241 / 25) ∧ sf35 (241 / 25) < 1 / 1000
+but is expected to have type
+  Berg.interior 964 52 (241 / 25) (4 / 35) ∧
+    23037190413375099309 / 1000000000000000000000000 < sf35 (241 / 25) ∧
+      sf35 (241 / 25) < 23037190413375099310 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (241 / 25) ∧ sf35 (241 / 25) < 0
+Mutants.lean:42:225: error: Type mismatch
+  jointNoiseSQ
+has type
+  Berg.interior 812 48 (203 / 25) (4 / 35) ∧
+    96566629698615844350 / 1000000000000000000000000 < sf35 (203 / 25) ∧
+      sf35 (203 / 25) < 96566629698615844351 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (203 / 25) ∧ sf35 (203 / 25) < 1 / 1000
+but is expected to have type
+  Berg.interior 812 48 (203 / 25) (4 / 35) ∧
+    96566629698615844350 / 1000000000000000000000000 > sf35 (203 / 25) ∧
+      sf35 (203 / 25) < 96566629698615844351 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (203 / 25) ∧ sf35 (203 / 25) < 1 / 1000
+Mutants.lean:43:220: error: Type mismatch
+  jointNoiseSQ
+has type
+  Berg.interior 812 48 (203 / 25) (4 / 35) ∧
+    96566629698615844350 / 1000000000000000000000000 < sf35 (203 / 25) ∧
+      sf35 (203 / 25) < 96566629698615844351 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (203 / 25) ∧ sf35 (203 / 25) < 1 / 1000
+but is expected to have type
+  Berg.interior 812 48 (203 / 25) (4 / 35) ∧
+    96566629698615844350 / 1000000000000000000000000 < sf35 (203 / 25) ∧
+      sf35 (203 / 25) < 96566629698615844351 / 1000000000000000000000000 ∧
+        0 / 1000 < sf35 (203 / 25) ∧ sf35 (203 / 25) < 0
+Mutants.lean:44:236: error: Type mismatch
+  jointVowels
+has type
+  Berg.interior 407 32 (407 / 100) (4 / 35) ∧
+    8198310139815976507442 / 1000000000000000000000000 < sf35 (407 / 100) ∧
+      sf35 (407 / 100) < 8198310139815976507443 / 1000000000000000000000000 ∧
+        15 / 2000 < sf35 (407 / 100) ∧ sf35 (407 / 100) < 17 / 2000
+but is expected to have type
+  Berg.interior 407 32 (407 / 100) (4 / 35) ∧
+    8198310139815976507442 / 1000000000000000000000000 > sf35 (407 / 100) ∧
+      sf35 (407 / 100) < 8198310139815976507443 / 1000000000000000000000000 ∧
+        15 / 2000 < sf35 (407 / 100) ∧ sf35 (407 / 100) < 17 / 2000
+Mutants.lean:45:230: error: Type mismatch
+  jointVowels
+has type
+  Berg.interior 407 32 (407 / 100) (4 / 35) ∧
+    8198310139815976507442 / 1000000000000000000000000 < sf35 (407 / 100) ∧
+      sf35 (407 / 100) < 8198310139815976507443 / 1000000000000000000000000 ∧
+        15 / 2000 < sf35 (407 / 100) ∧ sf35 (407 / 100) < 17 / 2000
+but is expected to have type
+  Berg.interior 407 32 (407 / 100) (4 / 35) ∧
+    8198310139815976507442 / 1000000000000000000000000 < sf35 (407 / 100) ∧
+      sf35 (407 / 100) < 8198310139815976507443 / 1000000000000000000000000 ∧
+        15 / 2000 < sf35 (407 / 100) ∧ sf35 (407 / 100) < 0
+Mutants.lean:46:37: error: Type mismatch
+  vowelPExcluded ?m.20 ?m.21
+has type
+  17 / 2000 < sf3 ?m.19
+but is expected to have type
+  17 / 2000 > sf3 (407 / 100)
+Mutants.lean:46:53: error: unsolved goals
+⊢ 813 / 200 ≤ ?m.19
+Mutants.lean:46:67: error: unsolved goals
+⊢ ?m.19 ≤ 163 / 40
+Mutants.lean:47:48: error: Type mismatch
+  wilks_F_share ?m.29 ?m.30 ?m.31
+has type
+  405 / 1000 < share ?m.27 (21 / ?m.28)
+but is expected to have type
+  405 / 1000 > share (278 / 100) (21 / 84)
+Mutants.lean:47:63: error: unsolved goals
+⊢ 111 / 40 ≤ ?m.27
+Mutants.lean:47:77: error: unsolved goals
+⊢ 167 / 2 ≤ ?m.28
+Mutants.lean:47:91: error: unsolved goals
+⊢ ?m.28 ≤ 169 / 2
+Mutants.lean:48:59: error: Type mismatch
+  rao_df.right.right
+has type
+  83822 / 1000 < raoError ∧ raoError < 83824 / 1000
+but is expected to have type
+  83822 / 1000 < raoError ∧ raoError < 83820 / 1000
+Mutants.lean:49:37: error: Type mismatch
+  ratio_bounds ?m.29 ?m.30 ((common_integer ?m.39).mpr rfl)
+has type
+  8 * 4 < 35 ∧ 35 < 9 * 4
+but is expected to have type
+  8 * 4 < 35 ∧ 35 < 8 * 4
+Mutants.lean:50:47: error: Type mismatch
+  quiet_sq_center
+has type
+  share (1458 / 100) (4 / 35) < 125 / 200
+but is expected to have type
+  share (1458 / 100) (4 / 35) > 125 / 200
+Mutants.lean:51:43: error: Type mismatch
+  common_integer ?m.13
+has type
+  common (↑4 / 35) ↔ 4 = 4
+but is expected to have type
+  common (↑4 / 35) ↔ 4 = 3
+Mutants.lean:52:74: error: Type mismatch
+  common_iff ?m.51
+has type
+  common (4 / 35) ↔ 1000 / 8751 ≤ 4 / 35 ∧ 4 / 35 ≤ 4200 / 36613
+but is expected to have type
+  common (4 / 35) ↔ 1001 / 8751 ≤ 4 / 35 ∧ 4 / 35 ≤ 4200 / 36613
+Mutants.lean:53:73: error: Type mismatch
+  blocked_rank
+has type
+  Module.finrank ℝ ↥(Submodule.span ℝ (Set.range blocked)) = 13
+but is expected to have type
+  Module.finrank ℝ ↥(Submodule.span ℝ (Set.range blocked)) = 5
+
+$ lake env leanexport Berg -- Berg.pooled_rank Berg.block_value Berg.blocked_independent Berg.blocked_rank Berg.adjusted_rank Berg.residual_dimensions Berg.scatter_psd Berg.paired_variance Berg.heterogeneity Berg.separate_equivalence Berg.ss_identity Berg.df_identity Berg.inverse_df Berg.scale_invariance Berg.compare_to_odds Berg.interval_iff Berg.cnc_interval Berg.cnc_decision Berg.cnc_sq_interval Berg.cnc_sq_decision Berg.quiet_interval Berg.quiet_decision Berg.quiet_sq_interval Berg.quiet_sq_decision Berg.noise_interval Berg.noise_decision Berg.noise_sq_interval Berg.noise_sq_decision Berg.vowels_interval Berg.vowels_decision Berg.quiet_sq_center Berg.common_iff Berg.common_integer Berg.all_integer_pairs Berg.arbitrarily_large Berg.ratio_bounds Berg.unique_with_tail Berg.log_tangent Berg.envelope_bound Berg.unique_integer_reference Berg.variable_derivative Berg.reference_of_coordinate Berg.law_three Berg.law_four Berg.massDerivative Berg.massIntegral Berg.normalizedU Berg.increasingU Berg.coordinateU Berg.sfContinuous Berg.sfDecreases Berg.sfPositiveOrZero Berg.sfCertificate Berg.bracket Berg.criticalBracket Berg.criticalFive Berg.jointCnc Berg.jointCncSQ Berg.jointQuiet Berg.jointQuietSQ Berg.jointNoise Berg.jointNoiseSQ Berg.jointVowels Berg.kernel3Continuous Berg.lower3 Berg.upper3 Berg.vowelPExcluded Berg.rao_df Berg.rao_ratio Berg.rao_lambda Berg.wilks_and_cube_root Berg.wilks_F_share
+exit 0
+
+$ leanchecker --from-export export.ndjson
+exit 0
+Lean default kernel accepts the solution
+
+$ leanchecker-paranoid --from-export export.ndjson
+exit 0
+Lean default kernel accepts the solution
+
+$ nanoda_bin checker.json
+exit 0
+
+$ con-ron export.ndjson
+exit 0
+con-ron: accepted 43153 declarations (--verified)
+
+$ con-leche export.ndjson
+exit 0
+con-leche: stats: phases: parse 1.2s (index 0.1s), check 2.9s
+con-leche: stats: check pool: 2.975s wall, 32 workers, 43153 records, busy 93.914s (98.6%); tail 0.031s after the last start, 32 busy then, 0.328s worker-time in it (32.7%)
+con-leche: stats: peak RSS 0.54 GiB
+con-leche: accepted 43153 declarations (--verified)
+
+$ lean4lean --import export.ndjson
+exit 0
+checked 43150 declarations
+
+50 matched controls accepted and 50 altered claims rejected.
