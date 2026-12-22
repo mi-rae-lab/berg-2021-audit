@@ -2,9 +2,23 @@
 
 **[Berg et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8062138/) · Independent AI audit · [v1.1.0](https://github.com/mi-rae-lab/berg-2021-audit/releases/tag/v1.1.0)**
 
-**The average gain slowed after eight. The study does not establish an eight-channel ceiling.** In ten adult implant users, the published recognition means rose by **10–14 percentage points** from eight to nominal twelve. All four gains were smaller than those from four to eight. The article reported no significant recognition contrast above eight. Sentence sound quality in quiet improved from eight to twelve (p = .014).
+## Abstract
+
+**Objective.** This independent AI audit examined whether the results of Berg et al. (2021) support a plateau in speech recognition at eight cochlear implant channels.
+
+**Methods.** We checked the published tables and figures, estimated paired changes from the plotted scores of ten adult cochlear implant users, and tested whether the reported statistics agreed after allowing for rounding. We used Lean to verify mathematical implications under explicit assumptions.
+
+**Results.** Across four recognition tasks, published group means rose by **10–14 percentage points** between the 8-channel and nominal 12-channel settings. Each gain was smaller than the corresponding gain from 4 to 8 channels. Paired estimates from the figure ranged from 9.4 to 13.7 points. The authors reported no statistically significant recognition differences above eight channels. They did report better sound quality for sentences in quiet at 12 versus 8 channels (*p* = .014).
+
+Assuming each reported *F* statistic, *p* value and partial η² came from the same standard univariate test, none of the seven channel effects was consistent with the stated degrees of freedom (3, 35). All seven were consistent with (4, 35), which could reflect a joint test of channel count and electrode distance.
+
+**Limitations.** Figure readings are approximate. The original observations and statistical output were unavailable, so the fitted model remains uncertain.
+
+**Conclusions.** Average gains diminished after eight channels. These results neither rule out further benefit nor establish an individual limit on the number of effective channels.
 
 [Scientific assessment](REVIEW.md) · [What changed](RELEASE.md) · [Evidence by claim](IMPACT_ASSESSMENT.md) · [Reproduce the audit](REPRODUCIBILITY.md)
+
+## Recognition gains from 8 to 12 channels
 
 [![Estimated paired recognition gains from Fig. 2 with exploratory 95% intervals for words, sentences and vowels](figures/paired.svg)](figures/paired.svg)
 
